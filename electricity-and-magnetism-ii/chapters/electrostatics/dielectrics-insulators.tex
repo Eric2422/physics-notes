@@ -1,0 +1,144 @@
+\chapter{Dielectrics and Insulators}
+
+\section{Insulators}
+
+In \textbf{insulators}, all chare is bound to atoms,
+i.e., they have no free electrons.
+
+\section{Dielectrics}
+
+For a \textbf{perfect dielectric},
+the internal electric field is
+\begin{equation}
+    \vec{E}_\mathrm{in} = \vec{0}
+\end{equation}
+because the charges perfectly re-arrange
+to counteract the external electric field.
+For \textbf{imperfect dielectrics},
+the internal and external electric fields are related by
+\begin{equation}
+    \vec{E}_\mathrm{in} = \frac{\vec{E}_\mathrm{in}}{\epsilon_\mathrm{r}},
+\end{equation}
+where \(\epsilon_\mathrm{r}\) is the \textbf{relative dielectric constant}
+and
+\begin{equation}
+    \epsilon_\mathrm{r} \ge 1.
+\end{equation}
+
+\section{Microsocpic Scale}
+
+Let's examine the effects of electric fields at the microscopic scale.
+Electric fields can have two effects on particles:
+\begin{enumerate}
+    \item stretch the particle,
+    \item rotate the particle.
+\end{enumerate}
+
+Let's first stretch the atom.
+For a neutral atom,
+we have a nucleus of charge \(+ze\)
+surrounded by a electron cloud of charge~\(-ze\).
+If we apply an external electric field~\(\vec{E}\),
+the electrons and nucleus move in opposite directions,
+creating the electric dipole moment
+\begin{equation}
+    \vec{p} = z d \vec{d}
+\end{equation}
+where \(d\) is the distance between the centers
+of the nucleus and electron cloud.
+Empirically, the dipole moment is given by
+\begin{equation}
+    \vec{p} = \alpha \vec{E}
+\end{equation}
+where \(\alpha\) is \textbf{polarizability}
+and roughly proportional to the volume of the atom.
+Thus,
+\begin{equation}
+    d \propto \vec{E}_\mathrm{ext}
+\end{equation}
+
+The field that the electron cloud exerts upon the nucleus
+is determined by Gauss' law.
+Let \(a\) be the radius of the electron cloud.
+which gives us
+\begin{equation}
+    \begin{aligned}
+        \oint \vec{E} \cdot \odif{a}
+        &=
+        \frac{Q}{\epsilon_0}
+        \\
+        \int_{0}^{2 \pi} \int_{0}^{\pi}
+        E d^2 \sin\theta
+        \odif{r} \odif{\theta} \odif{\phi}
+        &=
+        \frac{Q}{\epsilon_0}
+        \\
+        4 \pi E d^2
+        &=
+        \\
+        E
+        &=
+        \frac{Q}{4 \pi \epsilon_0 d^2}
+        \\
+        &=
+        \frac{1}{4 \pi \epsilon_0 d^2} \frac{(4/3) \pi d^3}{(4/3) \pi a^3} (-q)
+        \\
+        &=
+        \frac{-q d}{4 \pi \epsilon_0 a^3}.
+    \end{aligned}
+\end{equation}
+This gives us a dipole of
+\begin{equation}
+    p
+    = q d
+    = 4 \pi \epsilon_0 a^3 E_\mathrm{ext}.
+\end{equation}
+This dipole-inducing effect is known as \textbf{Stark's effect}.
+
+Now let's consider rotating the particles.
+Some molecules have \textbf{permanent electric dipoles}, e.g., water.
+If we apply an electric field, the water molecule experiences a torque.
+Let the between the positive and negative charges of the dipole be \(d\).
+\begin{figure}
+    \resizebox{\linewidth}{!}{\input{assets/dipole-torque.tex}}
+    \caption{Torque exerted by an electric field upon a dipole.}
+\end{figure}
+The torque is
+\begin{equation}
+    \begin{aligned}
+        \vec{\tau}
+        &=
+        \vec{r} \times \vec{F}
+        \\
+        &=
+        \frac{\vec{d}}{2} \times q \vec{E}_\mathrm{ext}
+        + \ab(- \frac{\vec{d}}{2}) \times \ab(-q \vec{E}_\mathrm{ext})
+        \\
+        &=
+        \vec{d} \times \ab(q \vec{E}_\mathrm{ext})
+        \\
+        &=
+        q \vec{d} \times \vec{E}_\mathrm{ext}
+        \\
+        &=
+        \vec{p} \times \vec{E}_\mathrm{ext}.
+        \\
+    \end{aligned}
+\end{equation}
+The minimum energy occurs when \(\vec{p} \parallel \vec{E}_\mathrm{ext}\).
+
+Microwave ovens operate on this principle of torque.
+The oscillating waves from the microwaves
+creates an oscillating torque upon the polar molecules in the food,
+particularly water.
+However, microwaves are ineffective at heating ice
+because the hydrogen bonding in ice prevents the water molecules from rotating.
+
+\section{Macroscopic Scale}
+
+We can extend the concept of dipoles to the macroscopic scale
+by defining the \textbf{polarization} to be
+\begin{equation}
+    \vec{P} \coloneq \frac{\vec{p}}{V},
+\end{equation}
+where \(\vec{p}\) is the dipole moment and \(V\) is the volume.
