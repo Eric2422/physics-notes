@@ -1,3 +1,46 @@
 \chapter{Magnetic Potential}
 
+By Gauss' law for magnetism, we know
+\begin{equation}
+    \nabla \cdot \vec{B} = 0.
+\end{equation}
+Thus, we can define a vector potential~\(\vec{A}\) such that
+\begin{equation}
+    \vec{B} = \nabla \times \vec{A},
+\end{equation}
+which is the \textbf{magnetic potential}.
+The divergence of the magnetic potential is
+\begin{equation}
+    \nabla \cdot \vec{B}
+    = \nabla \cdot (\nabla \times \vec{A})
+    = 0.
+\end{equation}
+This magnetic potential is not as nice and simple as the electric potential
+because it's a vector, not a scalar.
+Also, it does readily lend itself to physical interpretations.
+The electric potential can be interpreted as energy per coulomb,
+but the magnetic field doesn't perform work upon charges.
+
+Similar to the electric potential,
+the magnetic potential isn't unique.
+Recall that the curl of a divergence is \(0\).
+Therefore, we can define another magnetic potential~\(\vec{A}'\) such that 
+\begin{equation}
+    \vec{A}' = \vec{A} + \nabla \chi
+\end{equation}
+where \(\chi\) is any scalar function of position.
+If we take the curl of \(\vec{A}'\), we find
+\begin{equation}
+    \nabla \times \vec{A}' 
+    = 
+    \nabla \times \vec{A} + \nabla \times \nabla \chi
+    = \vec{B},
+\end{equation}
+so this second scalar function.
+So how do we deal with this ambiguity?
+The simplest method is the \textbf{Coulomb gauge choice} where 
+\begin{equation}
+    \nabla \cdot \vec{A} = 0.
+\end{equation}
+
 \section{Multipole Expansion of Magnetic Potential}
