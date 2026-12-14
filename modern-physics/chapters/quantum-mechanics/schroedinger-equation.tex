@@ -55,7 +55,32 @@ with walls of potential~\(V = \infty\) at each end.
 \begin{figure}[ht]
     \resizebox{\linewidth}{!}{\input{assets/infinite-square-well.tikz}}
     \caption{Infinite square well}
+    \label{fig:infinite-sq-well}
 \end{figure}
+
+For \(0 < x < L\), the Schrödinger equation gives us
+\begin{equation}
+    i \hbar \pdv{\Psi}{t} = - \frac{\hbar^2}{2 m} \pdv[2]{\Psi}{x}.
+\end{equation}
+Elsewhere, we get
+\begin{equation}
+    i \hbar \pdv{\Psi}{t}
+    =
+    - \frac{\hbar^2}{2 m} \pdv[2]{\Psi}{x}
+    + \infty \Psi
+    .
+\end{equation}
+
+Since \(V(x = 0, t) = V(x = L, t) = \infty\),
+\begin{equation}
+    \Psi(x = 0, t) = \Psi(x = L, t) = 0
+\end{equation}
+to keep the equation finite.
+
+From our boundary conditions, we can guess a time-independent solution of
+\begin{equation}
+    \phi = \sin f
+\end{equation}
 
 \section{Harmonic Oscillator}
 
