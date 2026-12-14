@@ -1,28 +1,67 @@
 \chapter{The Schrödinger Equation}
 
-Earlier, de Broglie conjectured that all matter is actually a wave.
-
-The \textbf{Schrödinger equation} describes the motion of quantum particles.
+Earlier, de~Broglie conjectured that all particles are waves.
+Schrödinger reasoned that if particles are waves,
+they must also have wave equations.
+The \textbf{Schrödinger equation} describes the motion of particles
+in quantum mechanics.
 In one dimension, it states
 \begin{equation} \label{eq:schroedinger}
     i \hbar \pdv{}{t} \Psi(x, t)
     =
-    - \frac{\hbar^2}{2 m} \pdv[2]{}{x} \Psi(x, t) + V(x, t) \Psi(x, t).
+    - \frac{\hbar^2}{2 m} \pdv[2]{}{x} \Psi(x, t) + V(x, t) \Psi(x, t),
 \end{equation}
-What \(\Psi\) represents is somewhat nebulous.
+where \(V\) is the potential.
+The meaning of \(\Psi\) is more abstract.
 When Schrödinger derived the equation himself,
 he didn't know what it represented either.
-The German physicist Max Born realized that the quantity \(\ab|\Psi(x, t)|^2\)
-represents the probability density of the particle
-being at a certain point in space and time.
 
-\section{One-Dimensional Infinite Well}
+Later, the German physicist Max Born
+realized that the quantity
+\begin{equation}
+    \ab|\Psi|^2
+\end{equation}
+represents the probability density
+of the particle being at a certain point in space and time.
+If we have an infinitesimal distance~\(\odif{x}\),
+the probability of the particle being between \(x_0\) and \(x_0 + \odif{x}\)
+at time~\(t\) is
+\begin{equation}
+    P(x_0 < x < x_0 \odif{x}) = \ab|\Psi(x, t)|^2 \odif{x}.
+\end{equation}
+By extension, the probability of the particle
+being from \(x_1\) to \(x_2\) is
+\begin{equation}
+    P(x_1 < x < x_2) = \int_{x_1}^{x_2} \ab|\Psi(x, t)|^2 \odif{x}.
+\end{equation}
+Note this also means the chance of a particle
+being at \emph{exactly} distance~\(x_0\) is 0
+because the upper and lower bounds of the integral would be the same.
 
-The simplest example of the Schrödinger equation is the 1D infinite well.
+Because \(\ab|\Psi|^2\) is a probability,
+\begin{equation}
+    \int_{-\infty}^{\infty} \ab|\Psi|^2 \odif{x} = 1.
+\end{equation}
+Otherwise, it wouldn't make any sense.
+Technically, probabilities also have to be non-negative,
+but a magnitude-squared is obviously non-negative.
+
+\section{1D Infinite Square Well} \label{sec:infinite-sq-well}
+
+The simplest example of the Schrödinger equation is the 1D infinite square well.
+We have a section of potential~\(V = 0\) and length~\(L\)
+with walls of potential~\(V = \infty\) at each end.
+
+\begin{figure}[ht]
+    \resizebox{\linewidth}{!}{\input{assets/infinite-square-well.tikz}}
+    \caption{Infinite square well}
+\end{figure}
+
+\section{Harmonic Oscillator}
 
 \section{Quantum Tunneling}
 
-Earlier we modelled the walls of the box with infinite potential,
-but of course, this is the case in reality.
+In \pgRef{sec:infinite-sq-well}, we modelled the walls with infinite potential,
+but of course in real life, there is not such things as infinite.
 
 \section{The Heisenberg Uncertainty Principle}
