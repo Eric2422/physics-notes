@@ -1,35 +1,35 @@
 \chapter{Vectors} \label{chap:vectors}
 
 \begin{center}
-    \begin{tabular}{ c|c }
-        \textbf{Vector}                                    & \textbf{Scalar} \\
-        \hline
-        Has both \textbf{direction} and \textbf{magnitude} & Has only magnitude \\
-        Displacement                                       & Length/distance \\
-        Velocity                                           & Speed \\
-        Gravitational fields                               & Mass
-    \end{tabular}
+  \begin{tabular}{ c|c }
+    \textbf{Vector}                                    & \textbf{Scalar} \\
+    \hline
+    Has both \textbf{direction} and \textbf{magnitude} & Has only magnitude \\
+    Displacement                                       & Length/distance \\
+    Velocity                                           & Speed \\
+    Gravitational fields                               & Mass
+  \end{tabular}
 \end{center}
 
 \section{Notation}
 
 \begin{subequations}
-    2D:
-    \begin{equation}
-        \arrow{v}
-        = \vec{v}
-        = \ab< v_x, v_y >
-        = \ab(v_x, v_y)
-        = v_x \vec{\iHat} + v_y \vec{\jHat}
-    \end{equation}
-    3D:
-    \begin{equation}
-        \arrow{v}
-        = \vec{v}
-        = \ab< v_x, v_y, v_z >
-        = \ab(v_x, v_y, v_z)
-        = v_x \vec{\iHat} + v_y \vec{\jHat} + v_z \vec{\hat{k}}
-    \end{equation}
+  2D:
+  \begin{equation}
+    \arrow{v}
+    = \vec{v}
+    = \ab< v_x, v_y >
+    = \ab(v_x, v_y)
+    = v_x \vec{\iHat} + v_y \vec{\jHat}
+  \end{equation}
+  3D:
+  \begin{equation}
+    \arrow{v}
+    = \vec{v}
+    = \ab< v_x, v_y, v_z >
+    = \ab(v_x, v_y, v_z)
+    = v_x \vec{\iHat} + v_y \vec{\jHat} + v_z \vec{\hat{k}}
+  \end{equation}
 \end{subequations}
 
 Note that \(\arrow{v}\) is more common in handwriting,
@@ -43,14 +43,14 @@ See \pgRef{sec:unit-vectors} for information about \(\vec{\iHat}\),
 \textbf{Magnitude} is the size of the vector.
 
 \begin{subequations}
-    2D:
-    \begin{equation}
-        \ab\|\vec{v}\|= \sqrt{{v_x}^2 + {v_y}^2}
-    \end{equation}
-    3D:
-    \begin{equation}
-        \ab\|\vec{v}\|= \sqrt{{v_x}^2 + {v_y}^2 + {v_z}^2}
-    \end{equation}
+  2D:
+  \begin{equation}
+    \ab\|\vec{v}\| = \sqrt{{v_x}^2 + {v_y}^2}
+  \end{equation}
+  3D:
+  \begin{equation}
+    \ab\|\vec{v}\| = \sqrt{{v_x}^2 + {v_y}^2 + {v_z}^2}
+  \end{equation}
 \end{subequations}
 
 \section{Unit Vectors} \label{sec:unit-vectors}
@@ -60,11 +60,11 @@ They are denoted using a "hat", e.g., \(\vec{\hat{v}}\) is "v-hat".
 
 The \textbf{standard unit vectors} are
 \begin{equation}
-    \begin{aligned}
-        \vec{\iHat} &\coloneq \vec{\hat{x}} \coloneq \ab< 1, 0, 0 >, \\
-        \vec{\jHat} &\coloneq \vec{\hat{y}} \coloneq \ab< 0, 1, 0 >, \\
-        \vec{\hat{k}} &\coloneq \vec{\hat{z}} \coloneq \ab< 0, 0, 1 >
-    \end{aligned}
+  \begin{aligned}
+    \vec{\iHat} &\coloneq \vec{\hat{x}} \coloneq \ab< 1, 0, 0 >, \\
+    \vec{\jHat} &\coloneq \vec{\hat{y}} \coloneq \ab< 0, 1, 0 >, \\
+    \vec{\hat{k}} &\coloneq \vec{\hat{z}} \coloneq \ab< 0, 0, 1 >
+  \end{aligned}
 \end{equation}
 \vfil
 
@@ -72,30 +72,30 @@ The \textbf{standard unit vectors} are
 
 \textbf{Vector addition}:
 \begin{equation}
-    \vec{u} + \vec{v} = \ab< u_x + v_x, u_y + v_y, u_z + v_z >
+  \vec{u} + \vec{v} = \ab< u_x + v_x, u_y + v_y, u_z + v_z >
 \end{equation}
 
 \textbf{Scalar multiplication}:
 \begin{equation}
-    c \vec{v} = \ab< c v_x, c v_y, c v_z >
+  c \vec{v} = \ab< c v_x, c v_y, c v_z >
 \end{equation}
 
 \textbf{Dot product}:
 \begin{equation}
-    \begin{aligned}
-        \vec{u} \cdot \vec{v} &= u_x v_x + u_y v_y + u_z v_z \\
-        &= \ab\|\vec{u}\|\ab\|\vec{v}\|\cos\theta
-    \end{aligned}
+  \begin{aligned}
+    \vec{u} \cdot \vec{v} &= u_x v_x + u_y v_y + u_z v_z \\
+    &= \ab\|\vec{u}\|\ab\|\vec{v}\|\cos\theta
+  \end{aligned}
 \end{equation}
 
 \textbf{Cross product}:
 \begin{equation}
-    \begin{aligned}
-        \vec{u} \times \vec{v}
-        &= \ab< u_y v_z - u_z v_y, u_z v_a - u_a v_z, u_a v_y - u_y v_a > \\
-        &= \ab\|\vec{u}\|\ab\|\vec{v}\|\vec{\hat{w}} \sin\theta \\
-        &= \vec{w}
-    \end{aligned}
+  \begin{aligned}
+    \vec{u} \times \vec{v}
+    &= \ab< u_y v_z - u_z v_y, u_z v_a - u_a v_z, u_a v_y - u_y v_a > \\
+    &= \ab\|\vec{u}\|\ab\|\vec{v}\|\vec{\hat{w}} \sin\theta \\
+    &= \vec{w}
+  \end{aligned}
 \end{equation}
 where \(\vec{\hat{w}}\) is a unit vector orthogonal to both
 \(\vec{u}\) and \(\vec{v}\)
@@ -107,12 +107,12 @@ and your thumb \(\vec{w}\).
 See \pgRef{fig:cross-right-hand-rule} for a diagram.
 
 \begin{figure}[ht] \label{fig:cross-right-hand-rule}
-    \centering
-    \input{../math/assets/cross-right-hand-rule.tikz}
-    \caption{
-        Right-hand rule for cross products.
-        The arrows represent \(\vec{u} \times \vec{v} = \vec{w}\).
-    }
+  \centering
+  \input{../math/assets/cross-right-hand-rule.tikz}
+  \caption{
+    Right-hand rule for cross products.
+    The arrows represent \(\vec{u} \times \vec{v} = \vec{w}\).
+  }
 \end{figure}
 
 \section{Direction of Rotation} \label{sec:direction-of-rotation}
@@ -126,12 +126,12 @@ your right thumb points in the direction of the vector.
 See \pgRef{fig:curl-right-hand-rule} for a diagram.
 
 \begin{figure}[ht] \label{fig:curl-right-hand-rule}
-    \centering
-    \input{../math/assets/curl-right-hand-rule.tikz}
-    \caption{
-        The right hand-rule for curling and rotation.
-        Your right thumb should point in the direction of \(\vec{v}\),
-        and your right fingers should wrap around as indicated by the
-        circling arrow.
-    }
+  \centering
+  \input{../math/assets/curl-right-hand-rule.tikz}
+  \caption{
+    The right hand-rule for curling and rotation.
+    Your right thumb should point in the direction of \(\vec{v}\),
+    and your right fingers should wrap around as indicated by the
+    circling arrow.
+  }
 \end{figure}
