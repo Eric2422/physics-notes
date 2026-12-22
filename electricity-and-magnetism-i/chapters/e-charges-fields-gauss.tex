@@ -13,8 +13,8 @@ that charge can not created or destroyed, only transferred,
 and the net charge has to remain constant.
 There are two ways to charge and discharge (i.e., move charges):
 \begin{itemize}
-    \item Conduction -- friction (triboelectricity) or contact
-    \item Induction -- contactless
+  \item Conduction -- friction (triboelectricity) or contact
+  \item Induction -- contactless
 \end{itemize}
 
 \textbf{Conductors} allow electrons to flow freely,
@@ -29,21 +29,21 @@ The magnitude of the electric force around a charged particle or
 sphere can be given by \textbf{Coulomb's law},
 which states
 \begin{equation} \label{eq:coulomb-law}
-    \begin{aligned}
-        F &= k \frac{q_1 q_2}{r^2} \\
-        &= \frac{q_1 q_2}{4 \pi \epsilon_0 r^2},
-    \end{aligned}
+  \begin{aligned}
+    F &= k \frac{q_1 q_2}{r^2} \\
+    &= \frac{q_1 q_2}{4 \pi \epsilon_0 r^2},
+  \end{aligned}
 \end{equation}
 where
 \begin{itemize}
-    \item \(F\) is the force that \emph{both} objects experience.
-    \item \(k = \frac{1}{4 \pi \epsilon_0}\) is the \textbf{Coulomb constant}.
-    \item \(q_1\) and \(q_2\) are the two charges of the two objects.
-        Note that both values are signed.
-    \item \(r\) is the distance between the two particles.
-    \item \(\epsilon_0 = \qty{8.854 187 8188(14)e-12}{\farad \per \metre}\)
-        is the \textbf{permittivity of free space}
-        or \textbf{vacuum permittivity}. \autocite{nist-epsilon_0}
+  \item \(F\) is the force that \emph{both} objects experience.
+  \item \(k = \frac{1}{4 \pi \epsilon_0}\) is the \textbf{Coulomb constant}.
+  \item \(q_1\) and \(q_2\) are the two charges of the two objects.
+    Note that both values are signed.
+  \item \(r\) is the distance between the two particles.
+  \item \(\epsilon_0 = \qty{8.854 187 8188(14)e-12}{\farad \per \metre}\)
+    is the \textbf{permittivity of free space}
+    or \textbf{vacuum permittivity}. \autocite{nist-epsilon_0}
 \end{itemize}
 Objects with charges of the same sign will repel each other,
 while objects with charges of opposite signs will attract each other.
@@ -58,23 +58,23 @@ They are useful for cases where we only know the charge of one particle,
 or wish to find the force exerted on multiple different particles.
 
 \begin{subequations}
-    The magnitude of the a charged sphere's electric field is given by
-    \begin{equation} \label{eq:sphere-electric-field}
-        \begin{aligned}
-            E &= k \frac{q}{r^2} \\
-            &= \frac{q}{4 \pi \epsilon_0 r^2}.
-        \end{aligned}
-    \end{equation}
-    In vector form, the electric field is
-    \begin{equation} \label{eq:sphere-electric-field-vector}
-        \begin{aligned}
-            \vec{E} &= k \frac{q}{\|\vec{r}\|^2} \hat{\vec{r}} \\
-            &= \frac{q}{4 \pi \epsilon_0 \|\vec{r}\|^2}  \hat{\vec{r}},
-        \end{aligned}
-    \end{equation}
-    where \(\vec{r}\) is the difference in position between the
-    sphere exerting the field and the particle receiving it,
-    i.e., \(\vec{r} = \vec{r_\mathrm{receive}} - \vec{r_\mathrm{exert}}\).
+  The magnitude of the a charged sphere's electric field is given by
+  \begin{equation} \label{eq:sphere-electric-field}
+    \begin{aligned}
+      E &= k \frac{q}{r^2} \\
+      &= \frac{q}{4 \pi \epsilon_0 r^2}.
+    \end{aligned}
+  \end{equation}
+  In vector form, the electric field is
+  \begin{equation} \label{eq:sphere-electric-field-vector}
+    \begin{aligned}
+      \vec{E} &= k \frac{q}{\|\vec{r}\|^2} \hat{\vec{r}} \\
+      &= \frac{q}{4 \pi \epsilon_0 \|\vec{r}\|^2}  \hat{\vec{r}},
+    \end{aligned}
+  \end{equation}
+  where \(\vec{r}\) is the difference in position between the
+  sphere exerting the field and the particle receiving it,
+  i.e., \(\vec{r} = \vec{r_\mathrm{receive}} - \vec{r_\mathrm{exert}}\).
 \end{subequations}
 Positive charges experience a force in the direction of the field,
 and negative charges experience a force in the opposite direction.
@@ -83,7 +83,7 @@ To find the force exerted on a charged particle,
 we multiply the electric field it is in by its charge,
 i.e.,
 \begin{equation}
-    \vec{F_E} = \vec{E} q,
+  \vec{F_E} = \vec{E} q,
 \end{equation}
 where \(\vec{F_E}\) is the electric force,
 \(\vec{E}\) is the electric field,
@@ -116,7 +116,7 @@ in analogy with flowing water.
 
 The general formula for flux is
 \begin{equation}
-    \Phi = \iint_S \vec{F}(\vec{r}) \cdot \odif{\vec{A}},
+  \Phi = \iint_S \vec{F}(\vec{r}) \cdot \odif{\vec{A}},
 \end{equation}
 where \(\vec{A}\) is the area vector
 and \(\vec{F}(\vec{r})\) is the function of the field in 3D space.
@@ -129,16 +129,16 @@ Surfaces can be either open (e.g., a window pane) or closed (e.g., a box).
 For the case of a uniform electric field passing through an flat open surface,
 the flux equation simplifies to
 \begin{equation}
-    \begin{aligned}
-        \Phi_E = \vec{E} \cdot \vec{A}
-    \end{aligned}
+  \begin{aligned}
+    \Phi_E = \vec{E} \cdot \vec{A}
+  \end{aligned}
 \end{equation}
 where
 \begin{itemize}
-    \item \(\Phi_E\) is the electric flux,
-    \item \(\vec{E}\) is the electric field vector,
-    \item \(\vec{A}\) is the area vector.
-        Note \(\vec{A}\) is in the direction of the area's normal vector.
+  \item \(\Phi_E\) is the electric flux,
+  \item \(\vec{E}\) is the electric field vector,
+  \item \(\vec{A}\) is the area vector.
+    Note \(\vec{A}\) is in the direction of the area's normal vector.
 \end{itemize}
 Our surface in this case is infinitely thin.
 By intuition, when \(\theta\) is \(\qty{90}{\degree}\),
@@ -156,15 +156,15 @@ This means that only electric charges inside a closed surface
 contributes to the electric flux,
 which leads us to \textbf{Gauss's law} in integral form:
 \begin{equation} \label{eq:gauss-law}
-    \oiint_S \vec{E} \cdot \odif{\vec{A}} = \frac{q}{\epsilon_0},
+  \oiint_S \vec{E} \cdot \odif{\vec{A}} = \frac{q}{\epsilon_0},
 \end{equation}
 where
 \begin{itemize}
-    \item \(\vec{E}\) is the electric field,
-    \item \(\vec{A}\) is the area vector of the surface,
-    \item \(q\) is the charge enclosed by the surface.
-        Some authors may use \(q_\mathrm{en}\)
-        to emphasized that it must be enclosed.
+  \item \(\vec{E}\) is the electric field,
+  \item \(\vec{A}\) is the area vector of the surface,
+  \item \(q\) is the charge enclosed by the surface.
+    Some authors may use \(q_\mathrm{en}\)
+    to emphasized that it must be enclosed.
 \end{itemize}
 
 Gauss's law is a generalization of Coulomb's law,
@@ -172,41 +172,41 @@ so we can show that Gauss's law simplies down to Coulomb's law
 for the case of a charge particle in a spheral surface.
 Let
 \begin{itemize}
-    \item \(\vec{A}\) be the area vector of the spherical surface
-        and \(A\) be its magnitude,
-    \item \(r\) be the radius of the spherical surface,
-    \item \(\vec{E}\) be the electric field and \(E\) be its magnitude,
-    \item \(\Phi_E\) be the electric flux,
-    \item \(q\) be the enclosed charge.
+  \item \(\vec{A}\) be the area vector of the spherical surface
+    and \(A\) be its magnitude,
+  \item \(r\) be the radius of the spherical surface,
+  \item \(\vec{E}\) be the electric field and \(E\) be its magnitude,
+  \item \(\Phi_E\) be the electric flux,
+  \item \(q\) be the enclosed charge.
 \end{itemize}
 The surface area of a sphere is given by
 \begin{equation}
-    A = 4 \pi r^2.
+  A = 4 \pi r^2.
 \end{equation}
 Since electric fields radiate in a sphere,
 the electric field and surface area are orthogonal at all points:
 \begin{equation}
-    \vec{E} \cdot \odif{\vec{A}} = E \odif{A}.
+  \vec{E} \cdot \odif{\vec{A}} = E \odif{A}.
 \end{equation}
 Since electric field is of equal magnitude at all points,
 we can multiply the electric field by area to find the flux is
 \begin{equation}
-    \Phi_E = 4 E \pi r^2.
+  \Phi_E = 4 E \pi r^2.
 \end{equation}
 By Gauss's law, [\pgRef{eq:gauss-law}] we know that
 \begin{equation}
-    \begin{aligned}
-        4 E \pi r^2 &= \frac{q}{\epsilon_0} \\
-        E &= \frac{q}{4 \epsilon_0 \pi r^2}.
-    \end{aligned}
+  \begin{aligned}
+    4 E \pi r^2 &= \frac{q}{\epsilon_0} \\
+    E &= \frac{q}{4 \epsilon_0 \pi r^2}.
+  \end{aligned}
 \end{equation}
 To get an electric force,
 let \(q_1 = q\) and multiply by the other particle's charge \(q_2\):
 \begin{equation*}
-    \begin{aligned}
-        4 E \pi r^2 &= \frac{q_1 q_2}{\epsilon_0} \\
-        E &= \frac{q_1 q_2}{4 \epsilon_0 \pi r^2}.
-    \end{aligned}
+  \begin{aligned}
+    4 E \pi r^2 &= \frac{q_1 q_2}{\epsilon_0} \\
+    E &= \frac{q_1 q_2}{4 \epsilon_0 \pi r^2}.
+  \end{aligned}
 \end{equation*}
 This leads us back to Coulomb's law [\pgRef{eq:coulomb-law}].
 
@@ -219,36 +219,36 @@ and \(\rho(r)\) be the charge density as a function of radius.
 
 The charge inside the sphere is
 \begin{equation}
-    q = \int_{0}^{\mathrm{R}} 4 \pi r^2 \rho(r) \odif{r}.
+  q = \int_{0}^{\mathrm{R}} 4 \pi r^2 \rho(r) \odif{r}.
 \end{equation}
 Similarly to the above derivation of Coulomb's law,
 the electric flux \(\Phi_E\) is \(4 E \pi R^2\),
 so we find
 \begin{equation}
-    \begin{aligned}
-        4 E \pi R^2
-        &= \frac{
-            \int_{0}^{\mathrm{R}} 4 \pi r^2 \rho(r) \odif{r}
-        }{\epsilon_0} \\
-        E
-        &= \frac{
-            \int_{0}^{\mathrm{R}} r^2 \rho(r) \odif{r}
-        }{R^2 \epsilon_0} \\
-    \end{aligned}
+  \begin{aligned}
+    4 E \pi R^2
+    &= \frac{
+      \int_{0}^{\mathrm{R}} 4 \pi r^2 \rho(r) \odif{r}
+    }{\epsilon_0} \\
+    E
+    &= \frac{
+      \int_{0}^{\mathrm{R}} r^2 \rho(r) \odif{r}
+    }{R^2 \epsilon_0} \\
+  \end{aligned}
 \end{equation}
 In the case where \(\rho(r)\) is a constant charge density~\(\rho\),
 we find
 \begin{equation}
-    \begin{aligned}
-        E
-        &= \frac{
-            \int_{0}^{\mathrm{R}} r^2 \rho \odif{r}
-        }{R^2 \epsilon_0} \\
-        &= \frac{
-            R^3 \rho
-        }{3 R^2 \epsilon_0} \\
-        &= \frac{
-            R \rho
-        }{3 \epsilon_0} \\
-    \end{aligned}
+  \begin{aligned}
+    E
+    &= \frac{
+      \int_{0}^{\mathrm{R}} r^2 \rho \odif{r}
+    }{R^2 \epsilon_0} \\
+    &= \frac{
+      R^3 \rho
+    }{3 R^2 \epsilon_0} \\
+    &= \frac{
+      R \rho
+    }{3 \epsilon_0} \\
+  \end{aligned}
 \end{equation}

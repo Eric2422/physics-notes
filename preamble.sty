@@ -1,7 +1,7 @@
 %% Citations
 \usepackage[
-    backend=biber,
-    style=phys,
+  backend=biber,
+  style=phys,
 ]{biblatex}
 \addbibresource{references.bib}
 
@@ -36,8 +36,8 @@
 %% References
 \usepackage[breaklinks]{hyperref}
 \hypersetup{
-    colorlinks = true,
-    allcolors = blue,
+  colorlinks = true,
+  allcolors = blue,
 }
 \usepackage[capitalize]{cleveref}
 \crefname{chapter}{Chap.}{Chaps.}
@@ -54,33 +54,33 @@
 \DTMsetstyle{iso}
 \usepackage{siunitx}
 \sisetup{
-    input-digits = 0123456789\pi,
-    inter-unit-product = \cdot,
+  input-digits = 0123456789\pi,
+  inter-unit-product = \cdot,
 }
 
 % Create custom title page.
 \newcommand{\titlePage}[1]{
-    \begin{titlepage}
-        \centering
-        \doublespacing
+  \begin{titlepage}
+    \centering
+    \doublespacing
 
-        \Huge
-        \textbf{#1} \\
-        \vfill
+    \Huge
+    \textbf{#1} \\
+    \vfill
 
-        \huge
-        Eric Zhang \\
-        \vfill
+    \huge
+    Eric Zhang \\
+    \vfill
 
-        \huge
-        \href{https://github.com/Eric2422/physics-notes}
-        {github.com/Eric2422/physics-notes} \\
-        \today
-    \end{titlepage}
+    \huge
+    \href{https://github.com/Eric2422/physics-notes}
+    {github.com/Eric2422/physics-notes} \\
+    \today
+  \end{titlepage}
 }
 \newcommand{\backToContents}{
-    \noindent
-    Back to \hyperref[contents]{Contents}
+  \noindent
+  Back to \hyperref[contents]{Contents}
 }
 
 % List math sections.
