@@ -46,7 +46,7 @@ jobs:
       - name: Move files
         run: |
           mkdir ./assets/
-          cp **/*.pdf ./assets/
+          mv **/*.pdf ./assets/
           cp README.md ./index.md
 
       - name: Build with Jekyll
