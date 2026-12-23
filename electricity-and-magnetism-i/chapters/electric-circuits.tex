@@ -72,10 +72,10 @@ Therefore, we can use dimensional analysis to find that
 \begin{equation}
   \begin{aligned}
     I V
-    &= \ab(\unit{\joule \per \coulomb})
+      &= \ab(\unit{\joule \per \coulomb})
     \ab(\unit{\coulomb\per \second})
     = \unit{\joule \per \second} \\
-    &= P \\
+      &= P \\
     P &= I V.
   \end{aligned}
 \end{equation}
@@ -100,20 +100,20 @@ From \pgRef{eq:current-charge}, we get
 \begin{equation}
   \begin{aligned}
     \epsilon - \odv{q}{t} R - \frac{q}{C} &= 0 \\
-    \odv{q}{t} R + \frac{q}{C} &= \epsilon \\
-    \odv{q}{t} + \frac{q}{R C} &= \epsilon \\
+    \odv{q}{t} R + \frac{q}{C}            &= \epsilon \\
+    \odv{q}{t} + \frac{q}{R C}            &= \epsilon \\
     \odv{q}{t} e^{\frac{t}{R C}}
     + \frac{q}{R C} e^{\frac{t}{R C}}
-    &= \epsilon e^{\frac{t}{R C}} \\
-    \odv{}{t} \ab[q e^{\frac{t}{R C}}] &= \epsilon e^{\frac{t}{R C}} \\
-    q e^{\frac{t}{R C}} &= \int \epsilon e^{\frac{t}{R C}} \odif{t}
+                                          &= \epsilon e^{\frac{t}{R C}} \\
+    \odv{}{t} \ab[q e^{\frac{t}{R C}}]    &= \epsilon e^{\frac{t}{R C}} \\
+    q e^{\frac{t}{R C}}                   &= \int \epsilon e^{\frac{t}{R C}} \odif{t}
   \end{aligned}
 \end{equation}
 Awkwardly, we need an integration constant but \(C\) is already taken.
 Let us use \(C_\mathrm{i}\) instead, giving us
 \begin{equation}
   \begin{aligned}
-    q e^{\frac{t}{R C}} &=  \epsilon R C e^{\frac{t}{R C}} + C_\mathrm{i} \\
-    q &=  \epsilon R C + C_\mathrm{i} e^{- \frac{t}{R C}} \\
+    q e^{\frac{t}{R C}} &= \epsilon R C e^{\frac{t}{R C}} + C_\mathrm{i} \\
+    q                   &= \epsilon R C + C_\mathrm{i} e^{- \frac{t}{R C}} \\
   \end{aligned}
 \end{equation}

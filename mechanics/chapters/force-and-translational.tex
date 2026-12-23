@@ -189,12 +189,12 @@ the gravitational field \(\vec{g}\) is given by
   \begin{aligned}
     g &= \frac{G}{r^2} \int_{0}^{r} 4\pi
     (r')^2 \rho \odif{r'} \\
-    &= \frac{4 G \pi \rho}{r^2}
+      &= \frac{4 G \pi \rho}{r^2}
     \int_{0}^{R} (r')^2 \odif{r'} \\
-    &= \frac{4 G \pi \rho}{r^2} \frac{r^3}{3} \\
-    &= \frac{4}{3} \pi G \rho r \\
-    &= \frac{4}{3} \pi G \frac{M}{\frac{4}{3} \pi R^3} r \\
-    &= \frac{G M r}{R^3}.
+      &= \frac{4 G \pi \rho}{r^2} \frac{r^3}{3} \\
+      &= \frac{4}{3} \pi G \rho r \\
+      &= \frac{4}{3} \pi G \frac{M}{\frac{4}{3} \pi R^3} r \\
+      &= \frac{G M r}{R^3}.
   \end{aligned}
 \end{equation}
 
@@ -274,8 +274,8 @@ the terminal velocity \(v_\mathrm{t}\) is achieved at
 \begin{equation} \label{eq:linear-terminal-velocity}
   \begin{aligned}
     - b v_\mathrm{t} - m g &= 0 \\
-    - b v_\mathrm{t} &= m g \\
-    v_\mathrm{t} &= - \frac{m}{b} g. \\
+    - b v_\mathrm{t}       &= m g \\
+    v_\mathrm{t}           &= - \frac{m}{b} g. \\
   \end{aligned} \\
 \end{equation}
 
@@ -302,17 +302,17 @@ finding that
 \begin{subequations}
   \begin{gather} \label{eq:drag-diff-eq}
     \begin{aligned}
-      F &= m a \\
-      - m g - bv &= m a \\
-      - m g - bv &= m \odv{v}{t} \\
-      \odv{v}{t} + \frac{b}{m} v &= - g \\
+      F                                           &= m a \\
+      - m g - bv                                  &= m a \\
+      - m g - bv                                  &= m \odv{v}{t} \\
+      \odv{v}{t} + \frac{b}{m} v                  &= - g \\
       \odv{v}{t} e^{\frac{b}{m} t} + \frac{b}{m} e^{\frac{b}{m}
-      t} v &= - g e^{\frac{b}{m} t} \\
+      t} v                                        &= - g e^{\frac{b}{m} t} \\
       \odv{}{t} \left[v e^{\frac{b}{m} t} \right] &= - g
       e^{\frac{b}{m} t} \\
-      v e^{\frac{b}{m} t} &= \int - g e^{\frac{b}{m} t} \odif{t} \\
-      v e^{\frac{b}{m} t} &= - \frac{m}{b} g e^{\frac{b}{m} t} + C \\
-      v &= - \frac{m}{b} g + C e^{- \frac{b}{m} t}. \\
+      v e^{\frac{b}{m} t}                         &= \int - g e^{\frac{b}{m} t} \odif{t} \\
+      v e^{\frac{b}{m} t}                         &= - \frac{m}{b} g e^{\frac{b}{m} t} + C \\
+      v                                           &= - \frac{m}{b} g + C e^{- \frac{b}{m} t}. \\
     \end{aligned}
   \end{gather}
   Solving for \(C\) using the initial condition \(v(0) = v_0\), we obtain
@@ -320,7 +320,7 @@ finding that
     \begin{aligned}
       v_0 &= - \frac{m}{b} g + C e^{- \frac{b}{m} 0} \\
       v_0 &= - \frac{m}{b} g + C \\
-      C &= v_0 + \frac{m}{b} g.
+      C   &= v_0 + \frac{m}{b} g.
     \end{aligned}
   \end{gather}
   Therefore, by plugging \(C\) back into \pgRef{eq:drag-diff-eq},
@@ -360,9 +360,9 @@ Integrating again to find position, we find
   \begin{aligned}
     \odv{y}{t} &= v_\mathrm{t} + \ab(v_0 - v_\mathrm{t}) e^{-
     \frac{b}{m} t} \\
-    y &= \int v_\mathrm{t} + \ab(v_0 - v_\mathrm{t}) e^{-
+    y          &= \int v_\mathrm{t} + \ab(v_0 - v_\mathrm{t}) e^{-
     \frac{b}{m} t} \odif{t} \\
-    y &= y_0
+    y          &= y_0
     + v_\mathrm{t} t
     + \ab(v_\mathrm{t} - v_0)
     \frac{m}{b}
@@ -459,7 +459,7 @@ use \pgRef{eq:centripetal-force}.
 \begin{equation}
   \begin{aligned}
     m \frac{v^2}{r} &= F \\
-    v &= \sqrt{\frac{F r}{m}}
+    v               &= \sqrt{\frac{F r}{m}}
   \end{aligned}
 \end{equation}
 
@@ -472,8 +472,8 @@ with \pgRef{eq:centripetal-force}, we find
 \begin{equation}
   \begin{aligned}
     G \frac{M m}{r^2} &= m \frac{v^2}{r} \\
-    G \frac{M}{r} &= v^2 \\
-    v &= \sqrt{G \frac{M}{r}}
+    G \frac{M}{r}     &= v^2 \\
+    v                 &= \sqrt{G \frac{M}{r}}
   \end{aligned}.
 \end{equation}
 Using \pgRef{eq:revolution-period}, we find the period~\(T\) is
@@ -481,9 +481,9 @@ Using \pgRef{eq:revolution-period}, we find the period~\(T\) is
   \begin{aligned}
     \frac{2 \pi r}{T} &= \sqrt{G \frac{M}{r}} \\
     \frac{T}{2 \pi r} &= \frac{1}{\sqrt{G \frac{M}{r}}} \\
-    &= \sqrt{\frac{r}{G M}} \\
-    T &= \frac{2 \pi r^{3/2}}{\sqrt{G M}} \\
-    T^2 &= \frac{4 \pi^2}{G M} r^3 \\
+                      &= \sqrt{\frac{r}{G M}} \\
+    T                 &= \frac{2 \pi r^{3/2}}{\sqrt{G M}} \\
+    T^2               &= \frac{4 \pi^2}{G M} r^3 \\
   \end{aligned}.
 \end{equation}
 
