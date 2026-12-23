@@ -68,8 +68,8 @@ or wish to find the force exerted on multiple different particles.
   In vector form, the electric field is
   \begin{equation} \label{eq:sphere-electric-field-vector}
     \begin{aligned}
-      \vec{E} &= k \frac{q}{|\vec{r}|^2} \hat{\vec{r}} \\
-              &= \frac{q}{4 \pi \epsilon_0 |\vec{r}|^2} \hat{\vec{r}},
+      \vec{E} &= k \frac{q}{|\vec{r}|^2} \uvec{r} \\
+              &= \frac{q}{4 \pi \epsilon_0 |\vec{r}|^2} \uvec{r},
     \end{aligned}
   \end{equation}
   where \(\vec{r}\) is the difference in position between the
@@ -163,7 +163,7 @@ where
   \item \(\vec{E}\) is the electric field,
   \item \(\vec{A}\) is the area vector of the surface,
   \item \(q\) is the charge enclosed by the surface.
-    Some authors may use \(q_\mathrm{en}\)
+    Some authors may use \(q_\mathrm{enc}\)
     to emphasized that it must be enclosed.
 \end{itemize}
 
@@ -226,29 +226,16 @@ the electric flux \(\Phi_E\) is \(4 E \pi R^2\),
 so we find
 \begin{equation}
   \begin{aligned}
-    4 E \pi R^2
-    &= \frac{
-      \int_{0}^{\mathrm{R}} 4 \pi r^2 \rho(r) \odif{r}
-    }{\epsilon_0} \\
-    E
-    &= \frac{
-      \int_{0}^{\mathrm{R}} r^2 \rho(r) \odif{r}
-    }{R^2 \epsilon_0} \\
+    4 E \pi R^2 &= \frac{\int_{0}^{\mathrm{R}} 4 \pi r^2 \rho(r) \odif{r}}{\epsilon_0} \\
+    E           &= \frac{\int_{0}^{\mathrm{R}} r^2 \rho(r) \odif{r}}{R^2 \epsilon_0} \\
   \end{aligned}
 \end{equation}
 In the case where \(\rho(r)\) is a constant charge density~\(\rho\),
 we find
 \begin{equation}
   \begin{aligned}
-    E
-    &= \frac{
-      \int_{0}^{\mathrm{R}} r^2 \rho \odif{r}
-    }{R^2 \epsilon_0} \\
-    &= \frac{
-      R^3 \rho
-    }{3 R^2 \epsilon_0} \\
-    &= \frac{
-      R \rho
-    }{3 \epsilon_0} \\
+    E &= \frac{\int_{0}^{\mathrm{R}} r^2 \rho \odif{r}}{R^2 \epsilon_0} \\
+      &= \frac{R^3 \rho}{3 R^2 \epsilon_0} \\
+      &= \frac{R \rho}{3 \epsilon_0} \\
   \end{aligned}
 \end{equation}
