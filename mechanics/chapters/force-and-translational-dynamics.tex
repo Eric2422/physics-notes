@@ -31,13 +31,13 @@ depends on whether the mass distribution is \textbf{discrete} or
 \textbf{continuous}.
 
 \begin{subequations}
-  For discrete masses (e.g., several balls), the center of mass is
+  For discrete masses (e.g., several balls), the center of mass is at
   \begin{equation}
     \begin{aligned}
-      x_{\mathrm{c.m.}} = \frac{\sum_i m_i x_i}{\sum_i m_i} \\
-      y_{\mathrm{c.m.}} = \frac{\sum_i m_i y_i}{\sum_i m_i} \\
-      z_{\mathrm{c.m.}} = \frac{\sum_i m_i z_i}{\sum_i m_i}
-    \end{aligned}.
+      x_{\mathrm{c.m.}} = \frac{\sum_i m_i x_i}{\sum_i m_i}, \\
+      y_{\mathrm{c.m.}} = \frac{\sum_i m_i y_i}{\sum_i m_i}, \\
+      z_{\mathrm{c.m.}} = \frac{\sum_i m_i z_i}{\sum_i m_i}.
+    \end{aligned}
   \end{equation}
   More compactly, we can re-write it as the vector
   \begin{equation}
@@ -58,7 +58,7 @@ e.g., distance.
 \subsection{Linear Mass Density}
 
 \textbf{Linear mass density} is mass per length,
-e.g., kilograms per metre \unit{\kilogram \per \metre}.
+e.g., kilograms per metre \unit{\kg \per \m}.
 Thus, the formula is
 \begin{equation}
   \lambda = \frac{m}{\ell}.
@@ -84,8 +84,8 @@ we can find the c.m. as long as the linear mass density is integrable.
 
 For higher dimensions, area and volume mass density exist,
 with symbols of \(\sigma\) and \(\rho\)
-and SI units of \unit{\kilogram \per \metre\squared}
-and \unit{\kilogram \per \metre\cubed}, respectively.
+and SI units of \unit{\kg \per \m\squared}
+and \unit{\kg \per \m\cubed}, respectively.
 
 They allow us to find the c.m. in higher dimensions,
 However, this requires multivariable calculus,
@@ -102,27 +102,31 @@ down into a linear density function using integration.
 For an area density,
 \begin{equation}
   \begin{aligned}
-    x_\mathrm{c.m.} &=
-    \frac{\iint_A x \sigma(x, y, z) \odif{A}}
-    {\iint_A \sigma(x, y) \odif{A}}, \\
-    y_\mathrm{c.m.} &=
-    \frac{\iint_A y \sigma(x, y, z) \odif{A}}
-    {\iint_A \sigma(x, y) \odif{A}}.
+    x_\mathrm{c.m.}
+    &=
+    \frac{\iint_A x \sigma(x, y, z) \odif{A}} {\iint_A \sigma(x, y) \odif{A}},
+    \\
+    y_\mathrm{c.m.}
+    &=
+    \frac{\iint_A y \sigma(x, y, z) \odif{A}} {\iint_A \sigma(x, y) \odif{A}}
+    .
   \end{aligned}
 \end{equation}
 
 For a volume density,
 \begin{equation}
   \begin{aligned}
-    x_\mathrm{c.m.} &=
-    \frac{\iiint_V x \rho(x, y, z) \odif{V}}
-    {\iiint_V \rho(x, y, z) \odif{V}}, \\
-    y_\mathrm{c.m.} &=
-    \frac{\iiint_V y \rho(x, y, z) \odif{V}}
-    {\iiint_V \rho(x, y, z) \odif{V}}, \\
-    z_\mathrm{c.m.} &=
-    \frac{\iiint_V z \rho(x, y, z) \odif{V}}
-    {\iiint_V \rho(x, y, z) \odif{V}}.
+    x_\mathrm{c.m.}
+    &=
+    \frac{\iiint_V x \rho(x, y, z) \odif{V}}{\iiint_V \rho(x, y, z) \odif{V}},
+    \\
+    y_\mathrm{c.m.}
+    &=
+    \frac{\iiint_V y \rho(x, y, z) \odif{V}}{\iiint_V \rho(x, y, z) \odif{V}},
+    \\
+    z_\mathrm{c.m.}
+    &=
+    \frac{\iiint_V z \rho(x, y, z) \odif{V}}{\iiint_V \rho(x, y, z) \odif{V}}.
   \end{aligned}
 \end{equation}
 
@@ -140,8 +144,8 @@ Some examples:
   \input{assets/free-body-diagram.tikz}
   \caption{
     Diagram to scale.
-    \(\vec{F_b}\) is of greater magnitude than and opposite
-    direction to \(\vec{F_a}\).
+    \(\vec{F_b}\) is of greater magnitude than
+    and opposite direction to \(\vec{F_a}\).
   }
 \end{figure}
 
@@ -155,8 +159,8 @@ The \textbf{gravitational force} outside of a sphere is given by
 where
 \begin{itemize}
   \item \(F\) is the magnitude of the gravitational force,
-  \item \(G = \qty{6.674 30(15)e-11}{\metre\cubed \per \kilogram \per
-    \second\squared}\)
+  \item \(G = \qty{6.674 30(15)e-11}{\m\cubed \per \kg \per
+    \s\squared}\)
     is the universal gravitational constant, \autocite{nist-G}
   \item \(m_1\) and \(m_2\) are the masses of the two objects,
   \item \(r\) is the distance between the two.
@@ -187,14 +191,12 @@ when the distance from the center~\(r\) is less than \(R\) (\(r < R\)),
 the gravitational field \(\vec{g}\) is given by
 \begin{equation}
   \begin{aligned}
-    g &= \frac{G}{r^2} \int_{0}^{r} 4\pi
-    (r')^2 \rho \odif{r'} \\
-    &= \frac{4 G \pi \rho}{r^2}
-    \int_{0}^{R} (r')^2 \odif{r'} \\
-    &= \frac{4 G \pi \rho}{r^2} \frac{r^3}{3} \\
-    &= \frac{4}{3} \pi G \rho r \\
-    &= \frac{4}{3} \pi G \frac{M}{\frac{4}{3} \pi R^3} r \\
-    &= \frac{G M r}{R^3}.
+    g &= \frac{G}{r^2} \int_{0}^{r} 4 \pi (r')^2 \rho \odif{r'} \\
+      &= \frac{4 G \pi \rho}{r^2} \int_{0}^{R} (r')^2 \odif{r'} \\
+      &= \frac{4 G \pi \rho}{r^2} \frac{r^3}{3} \\
+      &= \frac{4}{3} \pi G \rho r \\
+      &= \frac{4}{3} \pi G \frac{M}{(4 / 3) \pi R^3} r \\
+      &= \frac{G M r}{R^3}.
   \end{aligned}
 \end{equation}
 
@@ -216,7 +218,7 @@ Types of \textbf{friction}:
     and increases as the force attempting to move the object increases.
 \end{itemize}
 
-The magnitude of kinetic friction \(F_\mathrm{fk}\) is given by
+The magnitude of kinetic friction~\(F_\mathrm{fk}\) is given by
 \begin{equation}
   F_\mathrm{fk} = \mu_\mathrm{k} F_\mathrm{N},
 \end{equation}
@@ -261,7 +263,7 @@ that is too mathematically complicated for AP Physics C:~Mechanics.
 
 A simpler approximation for the drag~\(\vec{F}_\mathrm{D}\) is
 \begin{equation} \label{eq:linear-drag}
-  \vec{F_\mathrm{D}} = - b \vec{v},
+  \vec{F_\mathrm{D}} = -b \vec{v},
 \end{equation}
 where \(b\) is an experimentally-determined constant
 and \(\vec{v}\) is the relative velocity between the object and fluid.
@@ -273,9 +275,9 @@ If an object is fallling vertically, with up as positive,
 the terminal velocity \(v_\mathrm{t}\) is achieved at
 \begin{equation} \label{eq:linear-terminal-velocity}
   \begin{aligned}
-    - b v_\mathrm{t} - m g &= 0 \\
-    - b v_\mathrm{t} &= m g \\
-    v_\mathrm{t} &= - \frac{m}{b} g. \\
+    -b v_\mathrm{t} -mg &= 0 \\
+    -b v_\mathrm{t}     &= mg \\
+    v_\mathrm{t}        &= -\frac{m}{b} g. \\
   \end{aligned} \\
 \end{equation}
 
@@ -302,36 +304,34 @@ finding that
 \begin{subequations}
   \begin{gather} \label{eq:drag-diff-eq}
     \begin{aligned}
-      F &= m a \\
-      - m g - bv &= m a \\
-      - m g - bv &= m \odv{v}{t} \\
-      \odv{v}{t} + \frac{b}{m} v &= - g \\
-      \odv{v}{t} e^{\frac{b}{m} t} + \frac{b}{m} e^{\frac{b}{m}
-      t} v &= - g e^{\frac{b}{m} t} \\
-      \odv{}{t} \left[v e^{\frac{b}{m} t} \right] &= - g
-      e^{\frac{b}{m} t} \\
-      v e^{\frac{b}{m} t} &= \int - g e^{\frac{b}{m} t} \odif{t} \\
-      v e^{\frac{b}{m} t} &= - \frac{m}{b} g e^{\frac{b}{m} t} + C \\
-      v &= - \frac{m}{b} g + C e^{- \frac{b}{m} t}. \\
+      F                                                &= ma \\
+      -mg - bv                                         &= ma \\
+      -mg - bv                                         &= m \odv{v}{t} \\
+      \odv{v}{t} + \frac{b}{m} v                       &= -g \\
+      \odv{v}{t} e^{bt / m} + \frac{b}{m} e^{bt / m} v &= -g e^{bt / m} \\
+      \odv{}{t} \ab[v e^{bt / m}]                      &= -g e^{bt / m} \\
+      v e^{bt / m}                                     &= \int -g e^{bt / m} \odif{t} \\
+      v e^{bt / m}                                     &= -\frac{m}{b} g e^{bt / m} + C \\
+      v                                                &= -\frac{m}{b} g + C e^{-bt / m}. \\
     \end{aligned}
   \end{gather}
   Solving for \(C\) using the initial condition \(v(0) = v_0\), we obtain
   \begin{gather}
     \begin{aligned}
-      v_0 &= - \frac{m}{b} g + C e^{- \frac{b}{m} 0} \\
-      v_0 &= - \frac{m}{b} g + C \\
-      C &= v_0 + \frac{m}{b} g.
+      v_0 &= -\frac{m}{b} g + C e^{-(b / m) 0} \\
+      v_0 &= -\frac{m}{b} g + C \\
+      C   &= v_0 + \frac{m}{b} g.
     \end{aligned}
   \end{gather}
   Therefore, by plugging \(C\) back into \pgRef{eq:drag-diff-eq},
   the velocity is
   \begin{equation}
-    v = - \frac{m}{b} g + \ab(v_0 + \frac{m}{b} g) e^{- \frac{b}{m} t}.
+    v = -\frac{m}{b} g + \ab(v_0 + \frac{m}{b} g) e^{-bt / m}.
   \end{equation}
   Using terminal velocity as given in \pgRef{eq:linear-terminal-velocity},
   the velocity of a falling body with linear drag is
   \begin{equation}
-    v = v_\mathrm{t} + \ab(v_0 - v_\mathrm{t}) e^{- \frac{b}{m} t}.
+    v = v_\mathrm{t} + \ab(v_0 - v_\mathrm{t}) e^{-bt / m}.
   \end{equation}
 \end{subequations}
 As \(t\) approaches infinity, the exponential component approaches 0.
@@ -348,25 +348,19 @@ Here is a graph to demonstrate to illustrate the behavior of the velocity:
   \caption{
     Example velocity graph of an object falling with linear drag.
     For this example,
-    the gravity~\(g = \qty{9.80665}{\metre \per \second}\),
-    the drag coefficient~\(b = \qty{1}{\newton \per \metre \per \second}\),
-    the mass~\(m = \qty{1}{\kilogram}\),
-    and the initial velocity~\(v_0 = \qty{0}{\metre \per \second}\).
+    the gravity~\(g = \qty{9.80665}{\m \per \s}\),
+    the drag coefficient~\(b = \qty{1}{\newton \per \m \per \s}\),
+    the mass~\(m = \qty{1}{\kg}\),
+    and the initial velocity~\(v_0 = \qty{0}{\m \per \s}\).
   }
 \end{figure}
 
 Integrating again to find position, we find
 \begin{equation}
   \begin{aligned}
-    \odv{y}{t} &= v_\mathrm{t} + \ab(v_0 - v_\mathrm{t}) e^{-
-    \frac{b}{m} t} \\
-    y &= \int v_\mathrm{t} + \ab(v_0 - v_\mathrm{t}) e^{-
-    \frac{b}{m} t} \odif{t} \\
-    y &= y_0
-    + v_\mathrm{t} t
-    + \ab(v_\mathrm{t} - v_0)
-    \frac{m}{b}
-    e^{- \frac{b}{m} t},
+    \odv{y}{t} &= v_\mathrm{t} + \ab(v_0 - v_\mathrm{t}) e^{-bt / m} \\
+    y          &= \int v_\mathrm{t} + \ab(v_0 - v_\mathrm{t}) e^{-bt / m} \odif{t} \\
+    y          &= y_0 + v_\mathrm{t} t + \ab(v_\mathrm{t} - v_0) \frac{m}{b} e^{-bt / m},
   \end{aligned}
 \end{equation}
 where \(y_0\) is the initial height.
@@ -377,11 +371,11 @@ To illustrate the behavior of the position, here is a an example graph:
   \caption{
     Example position graph of an object falling with linear drag.
     For this example,
-    the gravity~\(g = \qty{9.80665}{\metre \per \second}\),
-    the drag coefficient~\(b = \qty{1}{\newton \per \metre \per \second}\),
-    the mass~\(m = \qty{1}{\kilogram}\),
-    the initial velocity~\(v_0 = \qty{0}{\metre \per \second}\),
-    and the initial position~\(y_0 = \qty{0}{\metre}\).
+    the gravity~\(g = \qty{9.80665}{\m \per \s}\),
+    the drag coefficient~\(b = \qty{1}{\newton \per \m \per \s}\),
+    the mass~\(m = \qty{1}{\kg}\),
+    the initial velocity~\(v_0 = \qty{0}{\m \per \s}\),
+    and the initial position~\(y_0 = \qty{0}{\m}\).
   }
 \end{figure}
 The graph becomes approximately linear as time~\(t\) approaches infinity.
@@ -390,14 +384,14 @@ The graph becomes approximately linear as time~\(t\) approaches infinity.
 
 \textbf{Ideal springs} are springs that perfectly follow \textbf{Hooke's law},
 \begin{equation} \label{eq:hookes-law}
-  F_\mathrm{s} = - k \Delta{x},
+  F_\mathrm{s} = -k \Delta{x},
 \end{equation}
 where
 \begin{itemize}
   \item \(F_\mathrm{s}\) is the magnitude of the spring force;
   \item \(k\) is the \textbf{spring constant},
     essentially a measure of how stiff the spring is,
-    with SI units of \unit{\newton \per \metre};
+    with SI units of \unit{\newton \per \m};
   \item \(\Delta{x}\) is the displacement of the end of the spring
     from its rest position.
 \end{itemize}
@@ -459,7 +453,7 @@ use \pgRef{eq:centripetal-force}.
 \begin{equation}
   \begin{aligned}
     m \frac{v^2}{r} &= F \\
-    v &= \sqrt{\frac{F r}{m}}
+    v               &= \sqrt{\frac{F r}{m}}
   \end{aligned}
 \end{equation}
 
@@ -472,18 +466,18 @@ with \pgRef{eq:centripetal-force}, we find
 \begin{equation}
   \begin{aligned}
     G \frac{M m}{r^2} &= m \frac{v^2}{r} \\
-    G \frac{M}{r} &= v^2 \\
-    v &= \sqrt{G \frac{M}{r}}
+    G \frac{M}{r}     &= v^2 \\
+    v                 &= \sqrt{G \frac{M}{r}}
   \end{aligned}.
 \end{equation}
 Using \pgRef{eq:revolution-period}, we find the period~\(T\) is
 \begin{equation}
   \begin{aligned}
-    \frac{2 \pi r}{T} &= \sqrt{G \frac{M}{r}} \\
-    \frac{T}{2 \pi r} &= \frac{1}{\sqrt{G \frac{M}{r}}} \\
-    &= \sqrt{\frac{r}{G M}} \\
-    T &= \frac{2 \pi r^{3/2}}{\sqrt{G M}} \\
-    T^2 &= \frac{4 \pi^2}{G M} r^3 \\
+    \frac{2 \pi r}{T} &= \sqrt{\frac{GM}{r}} \\
+    \frac{T}{2 \pi r} &= \frac{1}{\sqrt{GM / r}} \\
+                      &= \sqrt{\frac{r}{GM}} \\
+    T                 &= \frac{2 \pi r^{3/2}}{\sqrt{GM}} \\
+    T^2               &= \frac{4 \pi^2}{GM} r^3 \\
   \end{aligned}.
 \end{equation}
 

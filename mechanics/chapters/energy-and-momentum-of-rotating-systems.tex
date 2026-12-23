@@ -30,9 +30,9 @@ and \(m\) be the mass of the rod.
 Then the work~\(W\) is
 \begin{equation}
   \begin{aligned}
-    W &= \int_{0}^\frac{\pi}{2} \frac{1}{2} m g \cos\theta \odif{\theta} \\
-    &= \frac{3}{2} g \ab\Big[\sin\theta]_0^\frac{\pi}{2} \\
-    &= \frac{3}{2} g.
+    W &= \int_{0}^{\pi / 2} \frac{1}{2} mg \cos\theta \odif{\theta} \\
+      &= \frac{3}{2} g \ab\Big[\sin\theta]_0^{\pi / 2} \\
+      &= \frac{3}{2} g.
   \end{aligned}
 \end{equation}
 
@@ -48,9 +48,9 @@ It is given by the equation
 Objects moving in a straight lines also have angular momentum.
 The formula for such objects is
 \begin{subequations}
-  \begin{align}
+  \begin{align} \label{eq:angular-momentum-linear-velocity}
     \vec{L} &= \vec{r} \times \vec{p} \\
-    L &= m v r \sin\theta. \label{eq:angular-momentum-linear-velocity}
+    L       &= m v r \sin\theta.
   \end{align}
 \end{subequations}
 
@@ -90,7 +90,7 @@ describe the motion of planets orbiting around a star.
 In elliptical \textbf{orbits}, both objects orbit around the center of mass,
 in this context called the \textbf{barycenter}.
 
-Imagine a planet of mass \(m\) orbitting around a star.
+Imagine a planet of mass~\(m\) orbitting around a star.
 There are two points in its orbit: A and B.
 Let
 \begin{itemize}
@@ -116,7 +116,7 @@ From the conservation of angular momentum
 and \pgRef{eq:angular-momentum-linear-velocity},
 we know
 \begin{align}
-  L_\mathrm{A} &= L_\mathrm{B}, \\
+  L_\mathrm{A}                &= L_\mathrm{B}, \\
   m v_\mathrm{A} r_\mathrm{A} &= m v_\mathrm{B} r_\mathrm{B}.
 \end{align}
 If we solve for either velocity we find
@@ -126,13 +126,13 @@ If we solve for either velocity we find
     v_\mathrm{B} &= v_\mathrm{A} \frac{r_\mathrm{A}}{r_\mathrm{B}}.
   \end{aligned}
 \end{equation}
-The above equations suggest that the planet moves faster at point A,
-when it is closer to the star, than at point B,
+The above equations suggest that the planet moves faster at point~A,
+when it is closer to the star, than at point~B,
 when it is farther from the star.
 
 This conclusion is actually a consequence of
-\hyperref[itm:keplers-2nd-law]{Kepler's second law of planetary
-motion} (\cpageref{itm:keplers-2nd-law}).
+\hyperref[itm:keplers-2nd-law]{Kepler's second law of planetary motion}
+(\cpageref{itm:keplers-2nd-law}).
 Since planetary motion is an ellipse,
 for the same amount of time to sweep the same area,
 the planet would have to travel faster to compensate for the smaller radius.
@@ -142,27 +142,27 @@ Mechanical energy of orbiting bodies:
   E = U + E_\mathrm{K} \\
   \begin{aligned}
     U &= - \int F \odif{r} \\
-    &= - \int G \frac{m_1 m_2}{r^2} \odif{r} \\
-    &= -G \frac{m_1 m_2}{r}
+      &= - \int G \frac{m_1 m_2}{r^2} \odif{r} \\
+      &= -G \frac{m_1 m_2}{r}
   \end{aligned}
 \end{gather}
 \begin{gather}
   \begin{aligned}
     E_\mathrm{K} = \frac{1}{2} m v^2 \nonumber \\
-    a_\mathrm{c} &= \frac{v^2}{r} \\
+    a_\mathrm{c}   &= \frac{v^2}{r} \\
     \therefore v^2 &= a_\mathrm{c} r
   \end{aligned}
   E_\mathrm{K} = \frac{1}{2} m a_\mathrm{c} r \\
   m a_\mathrm{c} = F_\mathrm{g} = G \frac{m_1 m_2}{r^2} \\
   \begin{aligned}
     E_\mathrm{K} &= \frac{1}{2} \frac{G m_1 m_2}{r^2} r \\
-    &= \frac{G m_1 m_2}{2 r}
+                 &= \frac{G m_1 m_2}{2 r}
   \end{aligned}
 \end{gather}
 \begin{equation}
   \begin{aligned}
-    E &= - \frac{G m_1 m_2}{r} + \frac{G m_1 m_2}{2 r} \\
-    &= - \frac{G m_1 m_2}{2 r}
+    E &= -\frac{G m_1 m_2}{r} + \frac{G m_1 m_2}{2 r} \\
+      &= -\frac{G m_1 m_2}{2 r}
   \end{aligned}
 \end{equation}
 
@@ -175,13 +175,13 @@ Let
   \item \(r\) the radius of the larger body.
   \item \(v\) be the escape velocity.
 \end{itemize}
-\(- \frac{G M m}{r} + \frac{1}{2} m v^2\) is the total energy.
+\(-\frac{G M m}{r} + \frac{1}{2} m v^2\) is the total energy.
 To escape, you need both 0 gravitational potential energy and 0 kinetic energy.
 Therefore, we find that
 \begin{equation}
   \begin{aligned}
-    - \frac{G M m}{r} + \frac{1}{2} m v^2 &= 0 \\
-    \frac{1}{2} m v^2 &= \frac{G M m}{r} \\
-    v &= \sqrt{\frac{2 G M}{r}}.
+    -\frac{G M m}{r} + \frac{1}{2} m v^2 &= 0 \\
+    \frac{1}{2} m v^2                    &= \frac{G M m}{r} \\
+    v                                    &= \sqrt{\frac{2 G M}{r}}.
   \end{aligned}
 \end{equation}
