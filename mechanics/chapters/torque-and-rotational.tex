@@ -263,15 +263,15 @@ Let
 Deriving \(\mu_\mathrm{s}\):
 \begin{equation}
   \begin{aligned}
-    F_\mathrm{N}            &= m g \cos\theta \\
-    \therefore F_\mathrm{f} &= \mu_\mathrm{s} m g \cos\theta
+    F_\mathrm{N}            &= mg \cos\theta \\
+    \therefore F_\mathrm{f} &= \mu_\mathrm{s} mg \cos\theta
   \end{aligned}
 \end{equation}
 \begin{equation} \label{eq:rolling-static-friction}
   \begin{aligned}
-    m g \sin\theta - F_\mathrm{f}                  &= m a \\
-    m g \sin\theta - \mu_\mathrm{s} m g \cos\theta &= m a \\
-    \mu_\mathrm{s}                                 &= - \frac{a}{g \cos\theta} + \tan\theta \\
+    mg \sin\theta - F_\mathrm{f}                 &= ma \\
+    mg \sin\theta - \mu_\mathrm{s} mg \cos\theta &= ma \\
+    \mu_\mathrm{s}                               &= -\frac{a}{g \cos\theta} + \tan\theta \\
   \end{aligned}
 \end{equation}
 \begin{equation} \label{eq:rolling-angular-accleration}
@@ -279,21 +279,21 @@ Deriving \(\mu_\mathrm{s}\):
     \tau           &= I \alpha \\
     r F_\mathrm{f} &= I \alpha \\
     \alpha         &= \frac{r F_\mathrm{f}}{I} \\
-                   &= \frac{r \mu_\mathrm{s} m g \cos\theta}{I} \\
+                   &= \frac{r \mu_\mathrm{s} mg \cos\theta}{I} \\
   \end{aligned}
 \end{equation}
 Plug in \pgRef{eq:rolling-angular-accleration}:
 \begin{equation}
   \begin{aligned} \label{eq:rolling-accleration}
     a &= r \alpha \\
-      &= \frac{r^2 \mu_\mathrm{s} m g \cos\theta}{I} \\
+      &= \frac{r^2 \mu_\mathrm{s} mg \cos\theta}{I} \\
   \end{aligned}
 \end{equation}
 Plug \cref{eq:rolling-accleration} into \pgRef{eq:rolling-static-friction}.
 \begin{equation}
   \begin{aligned}
-    \mu_\mathrm{s}                                  &= -\frac{\ab(r^2 \mu_\mathrm{s} m g \cos\theta) / I}{g \cos\theta} + \tan\theta \\
-                                                    &= - \frac{\mu_\mathrm{s} m r^2}{I} + \tan\theta \\
+    \mu_\mathrm{s}                                  &= -\frac{\ab(r^2 \mu_\mathrm{s} mg \cos\theta) / I}{g \cos\theta} + \tan\theta \\
+                                                    &= -\frac{\mu_\mathrm{s} m r^2}{I} + \tan\theta \\
     \mu_\mathrm{s} + \frac{\mu_\mathrm{s} m r^2}{I} &= \tan\theta \\
     \mu_\mathrm{s} \ab(1 + \frac{m r^2}{I})         &= \tan\theta \\
     \mu_\mathrm{s}                                  &= \frac{\tan\theta}{1 + m r^2 / I} \\

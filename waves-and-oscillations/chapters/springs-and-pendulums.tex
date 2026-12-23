@@ -9,8 +9,8 @@ therefore, they have no moment of inertia.
 By Newton's second law,
 \begin{equation}
   \begin{aligned}
-    F                &= m a \\
-    -m g \sin \theta &= m \ell \ddot{\theta}.
+    F               &= ma \\
+    -mg \sin \theta &= m \ell \ddot{\theta}.
   \end{aligned}
 \end{equation}
 
@@ -20,14 +20,14 @@ the small-angle approximation~\(\sin\theta \approx \theta\)
 results in a error of less than 1\% in the gravitational force.
 Thus, we find
 \begin{align}
-  - m g \theta                    &\approx m \ell \ddot{\theta} \\
+  - mg \theta                     &\approx m \ell \ddot{\theta} \\
   \ddot{\theta} + \omega^2 \theta &\approx 0,~\omega = \sqrt{\frac{g}{\ell}}.
 \end{align}
 
 For physical pendulums, the rotational inertia is not 0.
 We find
 \begin{align}
-  -m g d \sin\theta              &= I \ddot{\theta} \\
+  -mg d \sin\theta               &= I \ddot{\theta} \\
   \ddot{\theta} + \omega^2\theta &\approx 0,~\omega = \sqrt{\frac{mgd}{I}},
 \end{align}
 where \(d\) is the distance between the center of mass and pivot.
@@ -38,11 +38,11 @@ Simple springs operate are governed by only Newton's second law and Hooke's law.
 The equation of motion is
 \begin{equation}
   \begin{aligned}
-    F                &= m a \\
+    F                &= ma \\
                      &= m \ddot{x} \\
-                     &= - k x \\
-    m \ddot{x}       &= - k x \\
-    m \ddot{x} + k x &= 0.
+                     &= -kx \\
+    m \ddot{x}       &= -kx \\
+    m \ddot{x} + kx &= 0.
   \end{aligned}
 \end{equation}
 We can solve this properly using differential equations,
@@ -106,8 +106,8 @@ with units of \unit{\newton \s \per \m},
 and the equation of motion is
 \begin{equation}
   \begin{aligned}
-    m \ddot{x}                                     &= - k x - b \dot{x} \\
-    m \ddot{x} + b \dot{x} + k x                   &= 0 \\
+    m \ddot{x}                                     &= -kx - b \dot{x} \\
+    m \ddot{x} + b \dot{x} + kx                    &= 0 \\
     \ddot{x} + \frac{b}{m} \dot{x} + \frac{k}{m} x &= 0 \\
     \ddot{x} + \gamma \dot{x} + \omega_0^2 x       &= 0.
   \end{aligned}
@@ -180,7 +180,7 @@ The spring is \textbf{overdamped} when
 
 The position is given by
 \begin{equation}
-  \boldsymbol{\hat{x}}(t) = A e^{i \phi} e^{- \mu t},
+  \boldsymbol{\hat{x}}(t) = A e^{i \phi} e^{-\mu t},
 \end{equation}
 where
 \begin{equation}

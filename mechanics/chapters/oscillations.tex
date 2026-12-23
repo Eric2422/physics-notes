@@ -69,9 +69,9 @@ Let
 The position function can be derived from
 \begin{equation}
   \begin{aligned}
-    F             &= m a \\
-    -k x          &= m \odv[2]{x}{t} \\
-    \odv[2]{x}{t} &= - \frac{k}{m} x.
+    F             &= ma \\
+    -kx           &= m \odv[2]{x}{t} \\
+    \odv[2]{x}{t} &= -\frac{k}{m} x.
   \end{aligned}
 \end{equation}
 \begin{subequations}
@@ -110,32 +110,32 @@ For ideal pendulums, i.e., ones with negligible moment of inertia,
 the angle function can be derived as following:
 \begin{equation} \label{eq:pendulum-forces}
   \begin{aligned}
-    F = m a \\
-    - m g \sin\theta = m a \\
-    - g \sin\theta = a \\
+    F              &= ma \\
+    -mg \sin\theta &= ma \\
+    -g \sin\theta  &= a \\
   \end{aligned}
 \end{equation}
 The arc length \(s\) is given by
 \begin{equation}
-  \begin{aligned}
-    s = \ell \theta. \\
-    \therefore a = \ell \odv[2]{\theta}{t}
-  \end{aligned}
+  s = \ell \theta.
 \end{equation}
-Plug back into \cref{eq:pendulum-forces}.
+Therefore,
+\begin{equation}
+  a = \ell \odv[2]{\theta}{t}.
+\end{equation}
+Plugging back into \cref{eq:pendulum-forces}, we get
 \begin{equation}
   \begin{aligned}
-    - g \sin\theta                                 &= \ell \odv[2]{\theta}{t} \\
+    -g \sin\theta                                  &= \ell \odv[2]{\theta}{t} \\
     \odv[2]{\theta}{t} + \frac{g}{\ell} \sin\theta &= 0
   \end{aligned}
 \end{equation}
-The \textbf{small-angle approximation} tells us that for sufficiently
-small angles
+The \textbf{small-angle approximation}~\(\sin\theta \approx \theta\) tells us
+that for sufficiently small angles
 (\qty{0.24}{\radian} gives less than 1\% error),
-\begin{gather}
-  \sin\theta \approx \theta \\
-  \therefore \odv[2]{\theta}{t} + \frac{g}{\ell} \theta \approx 0.
-\end{gather}
+\begin{equation}
+  \odv[2]{\theta}{t} + \frac{g}{\ell} \theta \approx 0.
+\end{equation}
 \begin{subequations}
   If we guess like we did for the spring oscillators, we find that
   \begin{equation}
@@ -143,7 +143,7 @@ small angles
   \end{equation}
   where
   \begin{equation}
-    \omega = \sqrt{\frac{g}{\ell}}
+    \omega = \sqrt{\frac{g}{\ell}}.
   \end{equation}
 \end{subequations}
 
@@ -155,11 +155,11 @@ Let \(r\) be the distance between the axis of rotation and center of mass.
 The angle function for a physical pendulum is derived as follows:
 \begin{equation}
   \begin{aligned}
-    \tau                                            &= I \alpha \\
-                                                    &= I \odv[2]{\theta}{t} \\
-    - r m g \sin\theta                              &= I \odv[2]{\theta}{t} \\
-    \odv[2]{\theta}{t} + \frac{r m g \sin\theta}{I} &= 0 \\
-    \odv[2]{\theta}{t} + \frac{r m g \theta}{I}     &\approx 0 \\
+    \tau                                          &= I \alpha \\
+                                                  &= I \odv[2]{\theta}{t} \\
+    -rmg \sin\theta                               &= I \odv[2]{\theta}{t} \\
+    \odv[2]{\theta}{t} + \frac{rmg \sin\theta}{I} &= 0 \\
+    \odv[2]{\theta}{t} + \frac{rmg \theta}{I}     &\approx 0 \\
   \end{aligned}
 \end{equation}
 \begin{subequations}
@@ -169,7 +169,7 @@ The angle function for a physical pendulum is derived as follows:
   \end{equation}
   where
   \begin{equation}
-    \omega = \sqrt{\frac{r m g}{I}}
+    \omega = \sqrt{\frac{rmg}{I}}
   \end{equation}
 \end{subequations}
 
@@ -188,10 +188,10 @@ Skipping the differential equations, the derivation for a torsion pendulum is
 \begin{subequations}
   \begin{equation}
     \begin{aligned}
-      - \tau               &= I \alpha \\
-      - k \theta           &= I \odv[2]{\theta}{t} \\
-      - \frac{k}{I} \theta &= \odv[2]{\theta}{t} \\
-      \theta(t)            &= \theta_\mathrm{max} \cos(\omega t + \phi),
+      -\tau               &= I \alpha \\
+      -k \theta           &= I \odv[2]{\theta}{t} \\
+      -\frac{k}{I} \theta &= \odv[2]{\theta}{t} \\
+      \theta(t)           &= \theta_\mathrm{max} \cos(\omega t + \phi),
     \end{aligned}
   \end{equation}
   where
