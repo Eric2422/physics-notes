@@ -27,7 +27,7 @@ Despite its name, the electromotive force is not a force.
 The relation between the voltage~\(V\) and current~\(I\) is given by
 \textbf{Ohm's law}:
 \begin{equation} \label{eq:ohms-law}
-  V = I R,
+  V = IR,
 \end{equation}
 where \(R\) is the \textbf{resistance}, which is measured in ohms~(\unit{\ohm}).
 
@@ -71,12 +71,10 @@ and amperes are equal to \unit{\coulomb \per \second}.
 Therefore, we can use dimensional analysis to find that
 \begin{equation}
   \begin{aligned}
-    I V
-      &= \ab(\unit{\joule \per \coulomb})
-    \ab(\unit{\coulomb\per \second})
-    = \unit{\joule \per \second} \\
-      &= P \\
-    P &= I V.
+    IV &= \ab(\unit{\joule \per \coulomb}) \ab(\unit{\coulomb\per \second})
+       &= \unit{\joule \per \second} \\
+       &= P \\
+    P  &= I V.
   \end{aligned}
 \end{equation}
 We can apply Ohm's law~[\pgRef{eq:ohms-law}] to replace either
@@ -94,26 +92,24 @@ it is going to take time since wires have an inherent resistance.
 From Kirchoff's loop rule~[\pgRef{eq:kirchoffs-loop-rule}],
 Ohm's law~[\pgRef{eq:ohms-law}], and \pgRef{eq:capacitance-def} we know
 \begin{equation}
-  \epsilon - I R - \frac{q}{C} = 0.
+  \epsilon - IR - \frac{q}{C} = 0.
 \end{equation}
 From \pgRef{eq:current-charge}, we get
 \begin{equation}
   \begin{aligned}
-    \epsilon - \odv{q}{t} R - \frac{q}{C} &= 0 \\
-    \odv{q}{t} R + \frac{q}{C}            &= \epsilon \\
-    \odv{q}{t} + \frac{q}{R C}            &= \epsilon \\
-    \odv{q}{t} e^{\frac{t}{R C}}
-    + \frac{q}{R C} e^{\frac{t}{R C}}
-                                          &= \epsilon e^{\frac{t}{R C}} \\
-    \odv{}{t} \ab[q e^{\frac{t}{R C}}]    &= \epsilon e^{\frac{t}{R C}} \\
-    q e^{\frac{t}{R C}}                   &= \int \epsilon e^{\frac{t}{R C}} \odif{t}
+    \epsilon - \odv{q}{t} R - \frac{q}{C}               &= 0 \\
+    \odv{q}{t} R + \frac{q}{C}                          &= \epsilon \\
+    \odv{q}{t} + \frac{q}{RC}                           &= \epsilon \\
+    \odv{q}{t} e^{t / (RC)} + \frac{q}{RC} e^{t / (RC)} &= \epsilon e^{t / (RC)} \\
+    \odv{}{t} \ab[q e^{t / (RC)}]                       &= \epsilon e^{t / (RC)} \\
+    q e^{t / (RC)}                                      &= \int \epsilon e^{t / (RC)} \odif{t}
   \end{aligned}
 \end{equation}
 Awkwardly, we need an integration constant but \(C\) is already taken.
 Let us use \(C_\mathrm{i}\) instead, giving us
 \begin{equation}
   \begin{aligned}
-    q e^{\frac{t}{R C}} &= \epsilon R C e^{\frac{t}{R C}} + C_\mathrm{i} \\
-    q                   &= \epsilon R C + C_\mathrm{i} e^{- \frac{t}{R C}} \\
+    q e^{t / (RC)} &= \epsilon RC e^{t / (RC)} + C_\mathrm{i} \\
+    q              &= \epsilon RC + C_\mathrm{i} e^{-t / (RC)} \\
   \end{aligned}
 \end{equation}

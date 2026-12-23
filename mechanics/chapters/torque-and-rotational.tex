@@ -91,7 +91,7 @@ The moment of inertia can be derived as
     I &= 2 \int_{0}^{\frac{\ell}{2}} r^2 \odif{m} \\
       &= 2 \int_{0}^{\frac{\ell}{2}} r^2 \lambda \odif{r} \\
       &= 2 \lambda \int_{0}^{\frac{\ell}{2}} r^2 \odif{r} \\
-      &= 2 \lambda \left[\frac{1}{3} r^3 \right]^\frac{\ell}{2}_0 \\
+      &= 2 \lambda \left[\frac{1}{3} r^3 \right]^{\ell / 2}_0 \\
       &= \frac{2 \lambda}{3} \frac{\ell^3}{8} \\
       &= \lambda \frac{\ell^3}{12} \\
       &= \frac{1}{12} M \ell^2
@@ -212,10 +212,10 @@ From \pgRef{eq:newtons-2nd-law-rotational},
 \end{equation}
 \begin{equation}
   \begin{aligned}
-    R F_\mathrm{T2} - R F_\mathrm{T1}  &= \frac{1}{2} M R a \\
-    F_\mathrm{T2} - F_\mathrm{T1}      &= \frac{1}{2} M a \\
-    m_2 a + m_2 g - \ab(m_1 a + m_1 g) &= \frac{1}{2} M a \\
-    m_2 g - m_1 g                      &= \frac{1}{2} M a - m_2 a + m_1 a \\
+    R F_\mathrm{T2} - R F_\mathrm{T1}  &= \frac{1}{2} MRa \\
+    F_\mathrm{T2} - F_\mathrm{T1}      &= \frac{1}{2} Ma \\
+    m_2 a + m_2 g - \ab(m_1 a + m_1 g) &= \frac{1}{2} Ma \\
+    m_2 g - m_1 g                      &= \frac{1}{2} Ma - m_2 a + m_1 a \\
     \ab(m_2 - m_1) g                   &= \ab(\frac{1}{2} M - m_2 + m_1) a \\
   \end{aligned}
 \end{equation}
@@ -292,16 +292,11 @@ Plug in \pgRef{eq:rolling-angular-accleration}:
 Plug \cref{eq:rolling-accleration} into \pgRef{eq:rolling-static-friction}.
 \begin{equation}
   \begin{aligned}
-    \mu_\mathrm{s}                                  &=
-    - \frac{
-      \frac{r^2 \mu_\mathrm{s} m g \cos\theta}{I}
-    }
-    {g \cos\theta}
-    + \tan\theta \\
+    \mu_\mathrm{s}                                  &= -\frac{\ab(r^2 \mu_\mathrm{s} m g \cos\theta) / I}{g \cos\theta} + \tan\theta \\
                                                     &= - \frac{\mu_\mathrm{s} m r^2}{I} + \tan\theta \\
     \mu_\mathrm{s} + \frac{\mu_\mathrm{s} m r^2}{I} &= \tan\theta \\
     \mu_\mathrm{s} \ab(1 + \frac{m r^2}{I})         &= \tan\theta \\
-    \mu_\mathrm{s}                                  &= \frac{\tan\theta}{1 + \frac{m r^2}{I}} \\
+    \mu_\mathrm{s}                                  &= \frac{\tan\theta}{1 + m r^2 / I} \\
                                                     &= \frac{I \tan\theta}{I + m r^2}
   \end{aligned}
 \end{equation}
