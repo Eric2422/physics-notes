@@ -2,15 +2,16 @@
 
 \section{Ohm's Law}
 
-\textbf{Electric current}~\(I\) is the flow of electrons through a conductor.
-It is a scalar measured in amperes (\unit{\ampere}),
+\textbf{Electric current} (symbol:~\(I\)) is the flow of electrons
+through a conductor.
+It is a scalar measured in amperes (\unit{\A}),
 also informally called "amps".
 Although the unit of current is amperes,
 a device that measures current is an \textbf{ammeter}.
 
 Current is the derivative of charge, i.e.,
 \begin{equation} \label{eq:current-charge}
-    I = \odv{q}{t}.
+  I = \odv{q}{t}.
 \end{equation}
 
 Despite electrons being the carriers of current,
@@ -21,15 +22,15 @@ this is called "\textbf{conventional current}".
 
 Electric currents occur in response to a voltage,
 and the voltage that drives a circuit is the \textbf{electromotive
-force}~(\textbf{emf}, symbol: \(\epsilon\)).
+force}~(\textbf{emf}, symbol:~\(\epsilon\)).
 Despite its name, the electromotive force is not a force.
 
 The relation between the voltage~\(V\) and current~\(I\) is given by
 \textbf{Ohm's law}:
-\begin{equation} \label{eq:ohms-law}
-    V = I R,
+\begin{equation} \label{eq:ohm-law}
+  V = IR,
 \end{equation}
-where \(R\) is the \textbf{resistance}, which is measured in ohms~(\unit{\ohm}).
+where \(R\) is the \textbf{resistance}, which is measured in ohm~(\unit{\ohm}).
 
 \textbf{Resistors} are devices that produce resistance.
 From a practical viewpoint,
@@ -40,46 +41,44 @@ considered resistors.
 
 \textbf{Kirchoff's laws}:
 \begin{enumerate}
-    \item \textbf{Kirchoff's junction rule}
-        states that the total input current and total output current
-        of a junction must be equal to each other:
-        \begin{equation}
-            I_\mathrm{in} = I_\mathrm{out}.
-        \end{equation}
-        This follows from the conservation of charge
-        (\cpageref{sec:electric-charges}).
-    \item \textbf{Kirchoff's loop rule} states that all the voltages
-        in a closed circuit must add up to \(\qty{0}{\volt}\):
-        \begin{equation} \label{eq:kirchoffs-loop-rule}
-            \sum_i V_i = 0.
-        \end{equation}
-        This results from the fact that electrostatic fields are conservative
-        [\pgRef{sec:electric-potential}].
+  \item \textbf{Kirchoff's junction rule}
+    states that the total input current and total output current
+    of a junction must be equal to each other:
+    \begin{equation}
+      I_\mathrm{in} = I_\mathrm{out}.
+    \end{equation}
+    This follows from the conservation of charge
+    (\cpageref{sec:electric-charges}).
+  \item \textbf{Kirchoff's loop rule} states that all the voltages
+    in a closed circuit must add up to \(\qty{0}{\V}\):
+    \begin{equation} \label{eq:kirchoffs-loop-rule}
+      \sum_i V_i = 0.
+    \end{equation}
+    This results from the fact that electrostatic fields are conservative
+    [\pgRef{sec:electric-potential}].
 \end{enumerate}
 
 \section{Power}
 
 \textbf{Power}~(symbol: \(P\)) is the work done per unit of time
 and has units of watts (\unit{\watt}),
-which are equivalent to \unit{\joule \per \second}.
+which are equivalent to \unit{\J \per \s}.
 
 In circuits,
 power is most commonly discussed in the context of heat dissipated
 from resistors.
-Volts are equal to \unit{\joule \per \coulomb},
-and amperes are equal to \unit{\coulomb \per \second}.
+Volts are equal to \unit{\J \per \C},
+and amperes are equal to \unit{\C \per \s}.
 Therefore, we can use dimensional analysis to find that
 \begin{equation}
-    \begin{aligned}
-        I V
-        &= \ab(\unit{\joule \per \coulomb})
-        \ab(\unit{\coulomb\per \second})
-        = \unit{\joule \per \second} \\
-        &= P \\
-        P &= I V.
-    \end{aligned}
+  \begin{aligned}
+    IV &= \ab(\unit{\J \per \C}) \ab(\unit{\C\per \s})
+       &= \unit{\J \per \s} \\
+       &= P \\
+    P  &= I V.
+  \end{aligned}
 \end{equation}
-We can apply Ohm's law~[\pgRef{eq:ohms-law}] to replace either
+We can apply Ohm's law~[\pgRef{eq:ohm-law}] to replace either
 current or voltage.
 
 \section{RC Circuits}
@@ -92,28 +91,26 @@ it is going to take time since wires have an inherent resistance.
 (You could try superconductors, but I doubt you have access to them.)
 
 From Kirchoff's loop rule~[\pgRef{eq:kirchoffs-loop-rule}],
-Ohm's law~[\pgRef{eq:ohms-law}], and \pgRef{eq:capacitance-def} we know
+Ohm's law~[\pgRef{eq:ohm-law}], and \pgRef{eq:capacitance-def} we know
 \begin{equation}
-    \epsilon - I R - \frac{q}{C} = 0.
+  \epsilon - IR - \frac{q}{C} = 0.
 \end{equation}
 From \pgRef{eq:current-charge}, we get
 \begin{equation}
-    \begin{aligned}
-        \epsilon - \odv{q}{t} R - \frac{q}{C} &= 0 \\
-        \odv{q}{t} R + \frac{q}{C} &= \epsilon \\
-        \odv{q}{t} + \frac{q}{R C} &= \epsilon \\
-        \odv{q}{t} e^{\frac{t}{R C}}
-        + \frac{q}{R C} e^{\frac{t}{R C}}
-        &= \epsilon e^{\frac{t}{R C}} \\
-        \odv{}{t} \ab[q e^{\frac{t}{R C}}] &= \epsilon e^{\frac{t}{R C}} \\
-        q e^{\frac{t}{R C}} &= \int \epsilon e^{\frac{t}{R C}} \odif{t}
-    \end{aligned}
+  \begin{aligned}
+    \epsilon - \odv{q}{t} R - \frac{q}{C}               &= 0 \\
+    \odv{q}{t} R + \frac{q}{C}                          &= \epsilon \\
+    \odv{q}{t} + \frac{q}{RC}                           &= \epsilon \\
+    \odv{q}{t} e^{t / (RC)} + \frac{q}{RC} e^{t / (RC)} &= \epsilon e^{t / (RC)} \\
+    \odv{}{t} \ab[q e^{t / (RC)}]                       &= \epsilon e^{t / (RC)} \\
+    q e^{t / (RC)}                                      &= \int \epsilon e^{t / (RC)} \odif{t}
+  \end{aligned}
 \end{equation}
 Awkwardly, we need an integration constant but \(C\) is already taken.
 Let us use \(C_\mathrm{i}\) instead, giving us
 \begin{equation}
-    \begin{aligned}
-        q e^{\frac{t}{R C}} &=  \epsilon R C e^{\frac{t}{R C}} + C_\mathrm{i} \\
-        q &=  \epsilon R C + C_\mathrm{i} e^{- \frac{t}{R C}} \\
-    \end{aligned}
+  \begin{aligned}
+    q e^{t / (RC)} &= \epsilon RC e^{t / (RC)} + C_\mathrm{i} \\
+    q              &= \epsilon RC + C_\mathrm{i} e^{-t / (RC)} \\
+  \end{aligned}
 \end{equation}

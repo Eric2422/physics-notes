@@ -3,7 +3,11 @@
 
 The \textbf{imaginary unit} is defined as
 \begin{eqnarray}
+<<<<<<< HEAD
     i \coloneq \sqrt{-1}.
+=======
+  i \coloneq \sqrt{-1}.
+>>>>>>> main
 \end{eqnarray}
 
 \textbf{Imaginary numbers} are the set of all numbers
@@ -21,12 +25,17 @@ the real part is \(\Re z = a\), and the imaginary part is \(\Im z = b\).
 
 The \textbf{complex conjugate} of \(z = a + bi\) is given by
 \begin{equation}
+<<<<<<< HEAD
     z^* \coloneq a - bi.
+=======
+  z^* \coloneq a - bi.
+>>>>>>> main
 \end{equation}
 The real part and imaginary parts of \(z\) can be found
 using the complex conjugate.
 The real part is
 \begin{equation}
+<<<<<<< HEAD
     \begin{aligned}
         \Re z &= a \\
         &= \frac{(a + bi) + (a - bi)}{2} \\
@@ -40,6 +49,21 @@ and the imaginary part is
         &= \frac{(a + bi) - (a - bi)}{2} \\
         &= \frac{z - z^*}{2i}.
     \end{aligned}
+=======
+  \begin{aligned}
+    \Re z &= a \\
+          &= \frac{(a + bi) + (a - bi)}{2} \\
+          &= \frac{z + z^*}{2},
+  \end{aligned}
+\end{equation}
+and the imaginary part is
+\begin{equation}
+  \begin{aligned}
+    \Im z &= b \\
+          &= \frac{(a + bi) - (a - bi)}{2} \\
+          &= \frac{z - z^*}{2i}.
+  \end{aligned}
+>>>>>>> main
 \end{equation}
 
 \section{Complex Plane}
@@ -51,25 +75,43 @@ and the y-axis being the imaginary part (i.e., \(b\)).
 Given a complex number~\(z\),
 its magnitude~\(\ab|z|\) is given by Pythagorean's theorem:
 \begin{equation}
+<<<<<<< HEAD
     \ab|z|
     = \sqrt{\Re(z)^2 + \Im(z)^2}
     = \sqrt{z^* z}.
+=======
+  \ab|z|
+  = \sqrt{\Re(z)^2 + \Im(z)^2}
+  = \sqrt{z^* z}.
+>>>>>>> main
 \end{equation}
 Its angle~\(\phi\) is derived through trigonometry
 (be careful about the quadrant restrictions of \(\arctan\) on calculators):
 \begin{equation}
+<<<<<<< HEAD
     \phi = \arctan\ab(\frac{\Im z}{\Re z}).
+=======
+  \phi = \arctan\ab(\frac{\Im z}{\Re z}).
+>>>>>>> main
 \end{equation}
 
 \section{Euler's Formula}
 
 Euler's formula states
 \begin{equation}
+<<<<<<< HEAD
     e^{i \theta} = \cos\theta + i \sin\theta.
 \end{equation}
 Therefore,
 \begin{equation}
     e^{a + bi} = e^a e^{bi} = e^a \ab(\cos b + i \sin b).
+=======
+  e^{i \theta} = \cos\theta + i \sin\theta.
+\end{equation}
+Therefore,
+\begin{equation}
+  e^{a + bi} = e^a e^{bi} = e^a \ab(\cos b + i \sin b).
+>>>>>>> main
 \end{equation}
 The complex exponential is often easier to work with
 than the trigonometric functions.
@@ -77,6 +119,7 @@ than the trigonometric functions.
 From Euler's formula, we can also make some useful observations.
 For example, consider the complex exponential
 \begin{equation}
+<<<<<<< HEAD
     z
     =
     i e^{i \theta}
@@ -94,6 +137,25 @@ Its complex conjugate is equal to
     =
     -i e^{-i \theta}
     .
+=======
+  z
+  =
+  i e^{i \theta}
+  =
+  i (\cos \theta + i \sin \theta)
+  =
+  i \cos \theta - \sin \theta
+  .
+\end{equation}
+Its complex conjugate is equal to
+\begin{equation}
+  z^*
+  =
+  -i \cos \theta - \sin \theta
+  =
+  -i e^{-i \theta}
+  .
+>>>>>>> main
 \end{equation}
 We can see that to find the complex conjugate,
 we just replace all \(i\) with \(-i\).

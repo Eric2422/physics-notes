@@ -4,11 +4,9 @@ name: Build and Deploy LaTeX
 
 # Controls when the workflow will run
 on:
-  # Triggers the workflow on push or pull request events but only for the "main" branch
+  # Triggers the workflow on push to the "main" branch
   push:
     branches: [ "main" ]
-  # pull_request:
-    # branches: [ "main" ]
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
@@ -40,13 +38,13 @@ jobs:
       - name: Compile LaTeX document
         uses: xu-cheng/latex-action@v4
         with:
-          root_file: "vol*/*.tex"
+          root_file: "volumes/*/*.tex"
           work_in_root_file_dir: true
 
       - name: Move files
         run: |
           mkdir ./assets/
-          cp **/*.pdf ./assets/
+          mv volumes/**/*.pdf ./assets/
           cp README.md ./index.md
 
       - name: Build with Jekyll
