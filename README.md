@@ -24,8 +24,8 @@ it's possible to learn Electricity and Magnetism I before Mechanics
 (in fact, that's the order I learned it in),
 but it's generally recommended to learn Mechanics first.
 
-1. [Mechanics](https://eric2422.github.io/physics-notes/assets/vol1-mechanics.pdf)
-2. [Electricity and Magnetism I](https://eric2422.github.io/physics-notes/assets/vol2-electricity-and-magnetism-i.pdf)
-3. [Waves and Oscillations](https://eric2422.github.io/physics-notes/assets/vol3-waves-and-oscillations.pdf)
-4. [Electricity and Magnetism II](https://eric2422.github.io/physics-notes/assets/vol4-electricity-and-magnetism-ii.pdf)
-5. [Modern Physics](https://eric2422.github.io/physics-notes/assets/vol5-modern-physics.pdf)
+1. [Mechanics](https://eric2422.github.io/physics-notes/assets/mechanics.pdf)
+2. [Electricity and Magnetism I](https://eric2422.github.io/physics-notes/assets/electricity-and-magnetism-i.pdf)
+3. [Waves and Oscillations](https://eric2422.github.io/physics-notes/assets/waves-and-oscillations.pdf)
+4. [Electricity and Magnetism II](https://eric2422.github.io/physics-notes/assets/electricity-and-magnetism-ii.pdf)
+5. [Modern Physics](https://eric2422.github.io/physics-notes/assets/modern-physics.pdf)

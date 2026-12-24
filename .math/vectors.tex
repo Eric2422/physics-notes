@@ -14,42 +14,42 @@
 \section{Notation}
 
 \begin{subequations}
-  2D:
+  The following are equivalent notations for 2D vectors:
   \begin{equation}
-    \arrow{v}
-    = \vec{v}
-    = \ab< v_x, v_y >
+    \vec{v}
+    = \arrow{v}
     = \ab(v_x, v_y)
-    = v_x \vec{\iHat} + v_y \vec{\jHat}
+    = \ab< v_x, v_y >
+    = v_x \uvec{x} + v_y \uvec{y}
+    = v_x \uvec{\imath} + v_y \uvec{\jmath}.
   \end{equation}
-  3D:
+  The following are equivalent notations for 3D vectors:
   \begin{equation}
-    \arrow{v}
-    = \vec{v}
-    = \ab< v_x, v_y, v_z >
+    \vec{v}
+    = \arrow{v}
     = \ab(v_x, v_y, v_z)
-    = v_x \vec{\iHat} + v_y \vec{\jHat} + v_z \uvec{k}
+    = \ab< v_x, v_y, v_z >
+    = v_x \uvec{x} + v_y \uvec{y} + v_z \uvec{z}
+    = v_x \uvec{\imath} + v_y \uvec{\jmath} + v_z \uvec{k}
   \end{equation}
 \end{subequations}
-
 Note that \(\arrow{v}\) is more common in handwriting,
 and \(\vec{v}\) is more common in print.
 
-See \pgRef{sec:unit-vectors} for information about \(\vec{\iHat}\),
-\(\vec{\jHat}\), and \(\uvec{k}\).
+See \pgRef{sec:unit-vectors} for information about \(\uvec{x}\),
+\(\uvec{y}\), and \(\uvec{z}\).
 
 \section{Magnitude}
 
 \textbf{Magnitude} is the size of the vector.
-
 \begin{subequations}
-  2D:
+  For 2D vectors, the magnitude is given by
   \begin{equation}
-    \ab|\vec{v}| = \sqrt{{v_x}^2 + {v_y}^2}
+    \ab|\vec{v}| = \sqrt{v_x^2 + v_y^2}.
   \end{equation}
-  3D:
+  For 3D vectors, the magnitude is given by
   \begin{equation}
-    \ab|\vec{v}| = \sqrt{{v_x}^2 + {v_y}^2 + {v_z}^2}
+    \ab|\vec{v}| = \sqrt{v_x^2 + v_y^2 + v_z^2}.
   \end{equation}
 \end{subequations}
 
@@ -61,9 +61,9 @@ They are denoted using a "hat", e.g., \(\uvec{v}\) is "v-hat".
 The \textbf{standard unit vectors} are
 \begin{equation}
   \begin{aligned}
-    \vec{\iHat}   &\coloneq \uvec{x} \coloneq \ab< 1, 0, 0 >, \\
-    \vec{\jHat}   &\coloneq \uvec{y} \coloneq \ab< 0, 1, 0 >, \\
-    \uvec{k} &\coloneq \uvec{z} \coloneq \ab< 0, 0, 1 >
+    \uvec{x} &= \uvec{\imath} \coloneq \ab( 1, 0, 0 ), \\
+    \uvec{y} &= \uvec{\jmath} \coloneq \ab( 0, 1, 0 ), \\
+    \uvec{z} &= \uvec{k} \coloneq \ab( 0, 0, 1 )
   \end{aligned}
 \end{equation}
 \vfil
@@ -72,19 +72,19 @@ The \textbf{standard unit vectors} are
 
 \textbf{Vector addition}:
 \begin{equation}
-  \vec{u} + \vec{v} = \ab< u_x + v_x, u_y + v_y, u_z + v_z >
+  \vec{u} + \vec{v} = \ab( u_x + v_x, u_y + v_y, u_z + v_z )
 \end{equation}
 
 \textbf{Scalar multiplication}:
 \begin{equation}
-  c \vec{v} = \ab< c v_x, c v_y, c v_z >
+  c \vec{v} = \ab( c v_x, c v_y, c v_z )
 \end{equation}
 
 \textbf{Dot product}:
 \begin{equation}
   \begin{aligned}
     \vec{u} \cdot \vec{v} &= u_x v_x + u_y v_y + u_z v_z \\
-                          &= \ab|\vec{u}|\ab|\vec{v}|\cos\theta
+                          &= \ab|\vec{u}| \ab|\vec{v}| \cos\theta
   \end{aligned}
 \end{equation}
 
@@ -92,8 +92,8 @@ The \textbf{standard unit vectors} are
 \begin{equation}
   \begin{aligned}
     \vec{u} \times \vec{v}
-    &= \ab< u_y v_z - u_z v_y, u_z v_a - u_a v_z, u_a v_y - u_y v_a > \\
-    &= \ab|\vec{u}|\ab|\vec{v}|\uvec{w} \sin\theta \\
+    &= \ab( u_y v_z - u_z v_y, u_z v_a - u_a v_z, u_a v_y - u_y v_a ) \\
+    &= \ab|\vec{u}| \ab|\vec{v}| \uvec{w} \sin\theta \\
     &= \vec{w}
   \end{aligned}
 \end{equation}
@@ -108,7 +108,7 @@ See \pgRef{fig:cross-right-hand-rule} for a diagram.
 
 \begin{figure}[ht] \label{fig:cross-right-hand-rule}
   \centering
-  \input{../math/assets/cross-right-hand-rule.tikz}
+  \input{../.math/assets/cross-right-hand-rule.tikz}
   \caption{
     Right-hand rule for cross products.
     The arrows represent \(\vec{u} \times \vec{v} = \vec{w}\).
@@ -127,7 +127,7 @@ See \pgRef{fig:curl-right-hand-rule} for a diagram.
 
 \begin{figure}[ht] \label{fig:curl-right-hand-rule}
   \centering
-  \input{../math/assets/curl-right-hand-rule.tikz}
+  \input{../.math/assets/curl-right-hand-rule.tikz}
   \caption{
     The right hand-rule for curling and rotation.
     Your right thumb should point in the direction of \(\vec{v}\),
