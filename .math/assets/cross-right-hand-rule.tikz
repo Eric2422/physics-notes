@@ -1,0 +1,5 @@
+\begin{tikzpicture}
+    \draw[->] (0, 0) -- (-150:3) node[midway, above] {\(\vec{u}\)};
+    \draw[->] (0, 0) -- (-30:3) node[midway, above] {\(\vec{v}\)};
+    \draw[->] (0, 0) -- (90:3) node[midway, right] {\(\vec{w}\)};
+\end{tikzpicture}

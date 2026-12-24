@@ -1,13 +1,14 @@
-
 check = false
+diff = false
 print = false
+fail-on-change = false
 wrap = true
 wraplen = 80
 tabsize = 2
 tabchar = "space"
 format-tables = true
+format-math = true
 stdin = false
-verbosity = "warn"
 lists = []
 no-indent-envs = []
 wrap-chars = [
@@ -58,3 +59,4 @@ wrap-chars = [
     "～",
     "￠",
 ]
+verbosity = "warn"
