@@ -35,15 +35,11 @@ jobs:
                   ruby-version: "4.0"
                   bundler-cache: true
 
-            - name: Enable extended globbing
-              run: |
-                  shopt -s extglob
-
             - name: Compile LaTeX document
               uses: xu-cheng/latex-action@v4
               with:
                   root_file: |
-                      !(template/math)/*.tex
+                      */*.tex
                   work_in_root_file_dir: true
 
             - name: Move files
