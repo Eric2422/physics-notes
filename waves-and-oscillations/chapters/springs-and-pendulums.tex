@@ -4,18 +4,18 @@
 
 \section{Pendulums}
 
-Simple pendulum have a massles rod/string;
-therefore, they have no moment of inertia.
-By Newton's second law,
+Simple pendulums have a massles rod/string;
+therefore, the rod has no moment of inertia.
+By Newton's second law, the equation of motion is
 \begin{equation}
   \begin{aligned}
-    F               &= ma \\
-    -mg \sin \theta &= m \ell \ddot{\theta}.
+    F              &= ma \\
+    -mg \sin\theta &= m \ell \ddot{\theta}.
   \end{aligned}
 \end{equation}
 
 For angles less than approximately \qty{0.24}{\radian}
-(\(\approx\qty{14.3}{\degree}\)),
+(\(\approx \qty{14.3}{\degree}\)),
 the small-angle approximation~\(\sin\theta \approx \theta\)
 results in a error of less than 1\% in the gravitational force.
 Thus, we find
@@ -30,11 +30,12 @@ where
 is the \textbf{natural frequency}.
 The reason for the subscript 0 will become apparent in later sections.
 
-For physical pendulums, the rotational inertia is not 0.
+For physical pendulums, the rod's rotational inertia is non-zero.
 We find
 \begin{align}
-  -mg d \sin\theta               &= I \ddot{\theta} \\
-  \ddot{\theta} + \omega_0^2\theta &\approx 0,
+  \tau                              &= I \alpha \\
+  -mgd \sin\theta                   &= I \ddot{\theta} \\
+  \ddot{\theta} + \omega_0^2 \theta &\approx 0,
 \end{align}
 where \(d\) is the distance between the center of mass and pivot
 and
