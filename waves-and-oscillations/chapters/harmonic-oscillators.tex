@@ -1,4 +1,4 @@
-\chapter{Springs and Pendulums}
+\chapter{Harmonic Oscillators}
 
 \mathTopics{\pgRef{chap:complex-and-imaginary-numbers}}
 
@@ -76,24 +76,24 @@ where
   \item \(\Re \tilde{x}(t) = x(t)\),
   \item \(A\) and \(B\) are amplitudes,
   \item \(\phi\) is a phase shift,
-  \item and \(z_0\) is a complex amplitude, which combines both
-    amplitude and phase shift.
+  \item and \(z_0\) is a complex amplitude,
+    which combines both amplitude and phase shift.
 \end{itemize}
 \(A\), \(B\), \(\phi\), and \(z_0\)
-can be found by plugging in and solving for initial conditions,
+can be found by plugging in and solving for the initial conditions,
 i.e., initial position and velocity.
 
-Solutions to differential equations are \textbf{linear},
+Solutions to the differential equation are \textbf{linear},
 i.e., linear combinations of solutions are \emph{also} solutions.
 Therefore,
 \begin{equation}
   \tilde{x}(t) = A e^{i \phi} e^{i \omega_0 t} + B e^{i \phi} e^{i \omega_0 t}
 \end{equation}
-is also valid.
+is also a solution.
 
 Finding the velocity and acceleration is straightforward:
-simply differentiate position.
-We find that the velocity is
+differentiate position with respect to time.
+We find the velocity is
 \begin{equation}
   \begin{aligned}
     \tilde{v}(t) &= \odv{}{t} \tilde{x}(t) \\
@@ -103,7 +103,7 @@ We find that the velocity is
 \end{equation}
 The factor of \(i\) gives a \qty{90}{\degree} phase shift ahead of position.
 
-Differentiaing again, we find that the acceleration is
+Differentiaing again, we find the acceleration is
 \begin{equation}
   \begin{aligned}
     \tilde{a}(t) &= \odv{}{t} \tilde{v}(t) \\
@@ -116,21 +116,25 @@ The minus indicates a \qty{180}{\degree} phase shift ahead of position.
 \section{Undriven, Damped Springs}
 
 Realistically, springs eventually lose energy.
-For our purposes, we assume a velocity-dependent spring \textbf{damping}~\(b\)
-with units of \unit{\N \s \per \m},
-and the equation of motion is
+For our purposes,
+we assume a velocity-dependent spring \textbf{damping}~\(b\)
+with units of \unit{\N\s \per \m}.
+The equation of motion is
 \begin{equation}
   \begin{aligned}
     m \ddot{x}                                     &= -kx - b \dot{x} \\
     m \ddot{x} + b \dot{x} + kx                    &= 0 \\
     \ddot{x} + \frac{b}{m} \dot{x} + \frac{k}{m} x &= 0 \\
-    \ddot{x} + \gamma \dot{x} + \omega_0^2 x       &= 0.
+    \ddot{x} + \gamma \dot{x} + \omega_0^2 x       &= 0,
   \end{aligned}
 \end{equation}
+where
+\begin{equation}
+  \gamma = \frac{n}{m}.
+\end{equation}
+Some authors prefer to define \(\gamma\) as \(\frac{b}{2m}\).
 
-Some textbooks define \(\gamma\) as \(\frac{b}{2m}\).
-
-We plug a guess of the form
+We plug in a guess of the form
 \begin{equation}
   \tilde{x}(t) = A e^{i \phi} e^{i \beta t}
 \end{equation}
@@ -141,11 +145,16 @@ and get
   A e^{i \phi} e^{-\frac{\gamma}{2} t}
   e^{\pm i \ab(\sqrt{\omega_0^2 - \gamma^2 / 4}) t}.
 \end{equation}
+\footnote{
+  In physics, such an educated guess is known as an \textit{ansatz},
+  which is a loanword from German.
+}
 
 Damped oscillators have three possible behaviors
-depending on the ratio between the damping coefficient \(\gamma\) and
-the natural frequency \(\omega_0\).
-The \textbf{quality factor} or \textbf{\(Q\) factor} is defined as
+depending on the ratio between the natural frequency~\(\omega_0\)
+and the damping coefficient~\(\gamma\).
+This ratio is the \textbf{quality factor} or \textbf{\(Q\) factor},
+which is defined as
 \begin{equation}
   Q \coloneq \frac{\omega_0}{\gamma}.
 \end{equation}
@@ -154,7 +163,7 @@ The three cases are as follows.
 
 \subsection{Underdamped}
 
-The spring is \textbf{underdamped} when
+The harmonic oscillator is \textbf{underdamped} when, equivalently,
 \begin{equation}
   \begin{aligned}
     \gamma                          &< 2 \omega_0, \\
@@ -176,11 +185,11 @@ is the \textbf{damped frequency}.
 The exponential~\(e^{-\gamma t / 2}\) forms an envelope for the solution,
 i.e., \(\ab|x(t)| \le A e^{-\gamma t / 2}\).
 
-Note that although the amplitude decays, the frequency \emph{does not}.
+Note that although the amplitude decays, the frequency does \emph{not}.
 
 \subsection{Overdamped}
 
-The spring is \textbf{overdamped} when
+The spring is \textbf{overdamped} when, equivalently,
 \begin{equation}
   \begin{aligned}
     \gamma                          &> 2 \omega_0, \\
@@ -201,7 +210,7 @@ is the damped frequency.
 
 \subsection{Critically Damped}
 
-The spring is \textbf{critically damped} when
+The spring is \textbf{critically damped} when, equivalently,
 \begin{equation}
   \begin{aligned}
     \gamma                          &= 2 \omega_0, \\
@@ -212,10 +221,22 @@ The spring is \textbf{critically damped} when
 
 \section{Driven, Undamped Springs}
 
-In the previous cases, our spring was free of external forces.
-Now we examine what happens when we apply a sinusoidal external force.
+In the previous cases,
+our spring was free of external forces or \textbf{drive}.
+Now we examine what happens when we apply a sinusoidal forcing.
+For now, we will neglect damping.
+
 Let the force be
 \begin{equation}
-  F = F_0 \cos(\omega_\mathrm{d} t),
+  F(t) = F_0 \cos(\omega_\mathrm{d} t),
 \end{equation}
 where \(\omega_\mathrm{d}\) is the \textbf{driving frequency}.
+The equation of motion becomes
+\begin{equation}
+  \begin{aligned}
+    m \ddot{x}                                     &= -kx - b \dot{x} \\
+    m \ddot{x} + b \dot{x} + kx                    &= F_0 \cos(\omega_\mathrm{d} t) \\
+    \ddot{x} + \frac{b}{m} \dot{x} + \frac{k}{m} x &= 0 \\
+    \ddot{x} + \gamma \dot{x} + \omega_0^2 x       &= 0,
+  \end{aligned}
+\end{equation}
