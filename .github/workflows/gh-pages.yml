@@ -35,7 +35,7 @@ jobs:
                   ruby-version: "4.0"
                   bundler-cache: true
 
-            - name: Compile LaTeX document
+            - name: Compile LaTeX documents
               uses: xu-cheng/latex-action@v4
               with:
                   root_file: |

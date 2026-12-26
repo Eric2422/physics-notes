@@ -4,33 +4,44 @@
 
 \section{Pendulums}
 
-Simple pendulum have a massles rod/string;
-therefore, they have no moment of inertia.
-By Newton's second law,
+Simple pendulums have a massles rod/string;
+therefore, the rod has no moment of inertia.
+By Newton's second law, the equation of motion is
 \begin{equation}
   \begin{aligned}
-    F               &= ma \\
-    -mg \sin \theta &= m \ell \ddot{\theta}.
+    F              &= ma \\
+    -mg \sin\theta &= m \ell \ddot{\theta}.
   \end{aligned}
 \end{equation}
 
 For angles less than approximately \qty{0.24}{\radian}
-(\(\approx\qty{14.3}{\degree}\)),
+(\(\approx \qty{14.3}{\degree}\)),
 the small-angle approximation~\(\sin\theta \approx \theta\)
 results in a error of less than 1\% in the gravitational force.
 Thus, we find
 \begin{align}
-  mg \theta                       &\approx m \ell \ddot{\theta} \\
-  \ddot{\theta} + \omega^2 \theta &\approx 0,~\omega = \sqrt{\frac{g}{\ell}}.
+  mg \theta                         &\approx m \ell \ddot{\theta} \\
+  \ddot{\theta} + \omega_0^2 \theta &\approx 0,
 \end{align}
+where
+\begin{equation}
+  \omega_0 = \sqrt{\frac{g}{\ell}}
+\end{equation}
+is the \textbf{natural frequency}.
+The reason for the subscript 0 will become apparent in later sections.
 
-For physical pendulums, the rotational inertia is not 0.
+For physical pendulums, the rod's rotational inertia is non-zero.
 We find
 \begin{align}
-  -mg d \sin\theta               &= I \ddot{\theta} \\
-  \ddot{\theta} + \omega^2\theta &\approx 0,~\omega = \sqrt{\frac{mgd}{I}},
+  \tau                              &= I \alpha \\
+  -mgd \sin\theta                   &= I \ddot{\theta} \\
+  \ddot{\theta} + \omega_0^2 \theta &\approx 0,
 \end{align}
-where \(d\) is the distance between the center of mass and pivot.
+where \(d\) is the distance between the center of mass and pivot
+and
+\begin{equation}
+  \omega_0 = \sqrt{\frac{mgd}{I}}.
+\end{equation}
 
 \section{Undriven, Undamped Springs}
 
@@ -57,7 +68,11 @@ but we are going to skip to the general solutions:
 \end{subequations}
 where
 \begin{itemize}
-  \item \(\omega_0 = \sqrt{\frac{k}{m}}\) is the \textbf{natural frequency},
+  \item
+    \begin{equation}
+      \omega_0 = \sqrt{\frac{k}{m}}
+    \end{equation}
+    is the natural frequency,
   \item \(\Re \tilde{x}(t) = x(t)\),
   \item \(A\) and \(B\) are amplitudes,
   \item \(\phi\) is a phase shift,
@@ -102,7 +117,7 @@ The minus indicates a \qty{180}{\degree} phase shift ahead of position.
 
 Realistically, springs eventually lose energy.
 For our purposes, we assume a velocity-dependent spring \textbf{damping}~\(b\)
-with units of \unit{\newton \s \per \m},
+with units of \unit{\N \s \per \m},
 and the equation of motion is
 \begin{equation}
   \begin{aligned}
@@ -124,11 +139,7 @@ and get
   \tilde{x}(t)
   =
   A e^{i \phi} e^{-\frac{\gamma}{2} t}
-  e^{\pm i \ab(\sqrt{\omega_0^2 - \gamma^2 / 4}) t},
-\end{equation}
-where
-\begin{equation}
-  \beta = \frac{i \gamma \pm \sqrt{4 \omega_0^2 - \omega^2}}{2}.
+  e^{\pm i \ab(\sqrt{\omega_0^2 - \gamma^2 / 4}) t}.
 \end{equation}
 
 Damped oscillators have three possible behaviors
@@ -200,3 +211,11 @@ The spring is \textbf{critically damped} when
 \end{equation}
 
 \section{Driven, Undamped Springs}
+
+In the previous cases, our spring was free of external forces.
+Now we examine what happens when we apply a sinusoidal external force.
+Let the force be
+\begin{equation}
+  F = F_0 \cos(\omega_\mathrm{d} t),
+\end{equation}
+where \(\omega_\mathrm{d}\) is the \textbf{driving frequency}.
