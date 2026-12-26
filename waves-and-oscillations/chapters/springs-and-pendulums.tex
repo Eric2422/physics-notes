@@ -25,21 +25,22 @@ Thus, we find
 \end{align}
 where
 \begin{equation}
-  \omega_0 = \sqrt{\frac{g}{\ell}}.
+  \omega_0 = \sqrt{\frac{g}{\ell}}
 \end{equation}
+is the \textbf{natural frequency}.
+The reason for the subscript 0 will become apparent in later sections.
 
 For physical pendulums, the rotational inertia is not 0.
 We find
 \begin{align}
   -mg d \sin\theta               &= I \ddot{\theta} \\
-  \ddot{\theta} + \omega^2\theta &\approx 0,
+  \ddot{\theta} + \omega_0^2\theta &\approx 0,
 \end{align}
 where \(d\) is the distance between the center of mass and pivot
 and
 \begin{equation}
-  \omega = \sqrt{\frac{mgd}{I}}
+  \omega_0 = \sqrt{\frac{mgd}{I}}.
 \end{equation}
-is the \textbf{natural frequency}.
 
 \section{Undriven, Undamped Springs}
 
@@ -137,11 +138,7 @@ and get
   \tilde{x}(t)
   =
   A e^{i \phi} e^{-\frac{\gamma}{2} t}
-  e^{\pm i \ab(\sqrt{\omega_0^2 - \gamma^2 / 4}) t},
-\end{equation}
-where
-\begin{equation}
-  \beta = \frac{i \gamma \pm \sqrt{4 \omega_0^2 - \omega^2}}{2}.
+  e^{\pm i \ab(\sqrt{\omega_0^2 - \gamma^2 / 4}) t}.
 \end{equation}
 
 Damped oscillators have three possible behaviors
