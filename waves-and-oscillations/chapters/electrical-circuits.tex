@@ -1,1 +1,28 @@
 \chapter{Electrical Circuits}
+
+Previously, we talked about mechanical systems such as springs and pendulums.
+Now we discuss a new type of oscillation:
+\textbf{alternating current} (\textbf{AC}).
+
+Consider an \textbf{LRC circuit},
+i.e., a circuit with an inductor, resistor and capacitor.
+By Kirchoff's voltage law, the total voltage of the circuit must add to 0.
+Therefore, the equation for voltage is
+\begin{equation}
+  \begin{aligned}
+    \frac{Q}{C} - L \odv{I}{t} - IR                        &= 0 \\
+    -L \odv[2]{Q}{t} - R \odv{Q}{t} + \frac{Q}{C}          &= 0 \\
+    \odv[2]{Q}{t} + \frac{}{L} \odv{Q}{t} + \frac{1}{LC} Q &= 0.
+  \end{aligned}
+\end{equation}
+
+By Kirchoff's current law,
+the current flowing through the circuit is
+\begin{equation}
+  \begin{aligned}
+    I                                            &= -C \odv{V}{t} \\
+    L \ab(-C \odv[2]{V}{t}) - RC \odv{V}{t}      &= -C \odv{V}{t} \\
+    -LC \odv[2]{V}{t} - RC \odv{V}{t}            &= -C \odv{V}{t} \\
+    \odv[2]{V}{t} + \frac{R}{L} - \frac{1}{LC} V &= 0.
+  \end{aligned}
+\end{equation}
