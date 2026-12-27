@@ -138,25 +138,50 @@ The equation of motion is
 \end{equation}
 where
 \begin{equation}
-  \gamma = \frac{n}{m}.
+  \gamma = \frac{b}{m}.
 \end{equation}
-Some authors prefer to define \(\gamma\) as \(\frac{b}{2m}\).
-
-We plug in a guess of the form
+We plug in a guess of the form%
+\footnote{
+  In physics, such an educated guess is known as an \textit{ansatz},
+  which is a loanword from German.
+}
 \begin{equation}
   \tilde{x}(t) = A e^{i \phi} e^{i \beta t}
 \end{equation}
 and get
 \begin{equation}
-  \tilde{x}(t)
-  =
-  A e^{i \phi} e^{-\frac{\gamma}{2} t}
-  e^{\pm i \ab(\sqrt{\omega_0^2 - \gamma^2 / 4}) t}.
+  \begin{aligned}
+    \ddot{\tilde{x}} + \gamma \dot{\tilde{x}} + \omega_0^2 \tilde{x}
+    &=
+    0
+    \\
+    -\beta^2 \tilde{x} + i \gamma \beta \tilde{x} + \omega_0^2 \tilde{x}
+    &=
+    0
+    \\
+    \ab[-\beta^2 + i \gamma \beta + \omega_0^2] \tilde{x}
+    &=
+    0
+    \\
+    -\beta^2 + i \gamma \beta + \omega_0^2
+    &=
+    0.
+  \end{aligned}
 \end{equation}
-\footnote{
-  In physics, such an educated guess is known as an \textit{ansatz},
-  which is a loanword from German.
-}
+If we solve for \(\beta\) using the quadratic formula, we find
+\begin{equation}
+  \beta
+  = \frac{i \gamma \pm \sqrt{4 \omega_0^2 - \gamma^2}}{2}
+  = i \gamma \pm \sqrt{\omega_0^2 - \gamma^2 / 4}.
+\end{equation}
+Our solution is thus 
+\begin{equation}
+  \tilde{x}(t) 
+  = A e^{i \phi} e^{i \beta t}
+  = A e^{i \phi} e^{-\gamma t / 2} e^{\pm i \sqrt{\omega_0^2 - \gamma^2 / 4} t}
+\end{equation}
+Some authors prefer to define \(\gamma\) as \(b / 2m\)
+to eliminate the fractions.
 
 Damped oscillators have three possible behaviors
 depending on the ratio between the natural frequency~\(\omega_0\)
@@ -166,7 +191,6 @@ which is defined as
 \begin{equation}
   Q \coloneq \frac{\omega_0}{\gamma}.
 \end{equation}
-
 The three cases are as follows.
 
 \subsection{Underdamped}
