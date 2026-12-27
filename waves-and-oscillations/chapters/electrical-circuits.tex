@@ -17,7 +17,7 @@ the equation for the voltage is
   \end{aligned}
 \end{equation}
 
-We can also rewrite this with the input voltage~\(V\).
+We can also rewrite this with the capacitor voltage~\(V\).
 The charge on a capacitor is
 \begin{equation}
   Q = CV.
@@ -31,15 +31,19 @@ If we differentiate with respect to time, we find the current is
 \end{equation}
 Therefore, the voltage across the resistor is
 \begin{equation}
-  V_R = IR = RC \odv{V}{t},
+  V_R = -IR = -RC \odv{V}{t},
 \end{equation}
 and the voltage across the inductor is
 \begin{equation}
   V_L
-  = L \odv{I}{t}
-  = LC \odv[2]{V}{t}.
+  = -L \odv{I}{t}
+  = -LC \odv[2]{V}{t}.
 \end{equation}
 Therefore, we can also write
 \begin{equation}
-  \odv[2]{V}{t} + \frac{R}{L} \odv{V}{t} - \frac{1}{LC} V = 0.
+  \begin{aligned}
+    V_L + V_R + V                                           &= 0 \\
+    -LC \odv[2]{V}{t} - RC \odv{V}{t} + V                   &= 0 \\
+    \odv[2]{V}{t} + \frac{R}{L} \odv{V}{t} - \frac{1}{LC} V &= 0.
+  \end{aligned}
 \end{equation}
