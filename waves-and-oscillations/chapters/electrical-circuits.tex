@@ -7,7 +7,8 @@ Now we discuss a new type of oscillation:
 Consider an \textbf{LRC circuit} in series,
 i.e., a circuit with an inductor, resistor, and capacitor in series.
 By Kirchoff's voltage law, the total voltage of the circuit must add to 0.
-Therefore, the equation for the voltage is
+Therefore, if we write it with respect to the charge~\(Q\),
+the equation for the voltage is
 \begin{equation}
   \begin{aligned}
     \frac{Q}{C} - L \odv{I}{t} - IR                        &= 0 \\
@@ -16,6 +17,7 @@ Therefore, the equation for the voltage is
   \end{aligned}
 \end{equation}
 
+We can also rewrite this with the input voltage~\(V\).
 The charge on a capacitor is
 \begin{equation}
   Q = CV.
@@ -27,12 +29,19 @@ If we differentiate with respect to time, we find the current is
     I          &= C \odv{V}{t}.
   \end{aligned}
 \end{equation}
-By Kirchoff's current law, the equation for the current is
+Therefore, the voltage across the resistor is
+\begin{equation}
+  V_R = IR = RC \odv{V}{t},
+\end{equation}
+and the voltage across the inductor is
+\begin{equation}
+  V_L
+  = L \odv{I}{t}
+  = LC \odv[2]{V}{t}.
+\end{equation}
+Therefore, we can also write
 \begin{equation}
   \begin{aligned}
-    I                                                       &= -C \odv{V}{t} \\
-    L \ab(-C \odv[2]{V}{t}) - RC \odv{V}{t}                 &= -C \odv{V}{t} \\
-    -LC \odv[2]{V}{t} - RC \odv{V}{t}                       &= -C \odv{V}{t} \\
     \odv[2]{V}{t} + \frac{R}{L} \odv{V}{t} - \frac{1}{LC} V &= 0.
   \end{aligned}
 \end{equation}
