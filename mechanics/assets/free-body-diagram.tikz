@@ -8,7 +8,7 @@
 
     \fill (0, 0) circle (0.25);
     \draw[->] (0, 0) -- (-3, 0) node[midway, below]
-    {\(F_a = \qty{2}{\newton}\)};
+    {\(F_a = \qty{2}{\N}\)};
     \draw[->] (0, 0) -- (4.5, 0) node[midway, below]
-    {\(F_b = \qty{3}{\newton}\)};
+    {\(F_b = \qty{3}{\N}\)};
 \end{tikzpicture}
