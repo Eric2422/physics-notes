@@ -11,7 +11,7 @@ a device that measures current is an \textbf{ammeter}.
 
 Current is the derivative of charge, i.e.,
 \begin{equation} \label{eq:current-charge}
-  I = \odv{q}{t}.
+  I = \odv{Q}{t}.
 \end{equation}
 
 Despite electrons being the carriers of current,
@@ -93,19 +93,19 @@ it is going to take time since wires have an inherent resistance.
 From Kirchoff's loop rule~[\pgRef{eq:kirchoffs-loop-rule}],
 Ohm's law~[\pgRef{eq:ohm-law}], and \pgRef{eq:capacitance-def} we know
 \begin{equation}
-  \epsilon - IR - \frac{q}{C} = 0.
+  \epsilon - IR - \frac{Q}{C} = 0.
 \end{equation}
 From \pgRef{eq:current-charge}, the equation for the charge is
 \begin{equation}
   \begin{aligned}
-    \epsilon - \odv{q}{t} R - \frac{q}{C}               &= 0 \\
-    \odv{q}{t} R + \frac{q}{C}                          &= \epsilon \\
-    \odv{q}{t} + \frac{q}{RC}                           &= \epsilon \\
-    \odv{q}{t} e^{t / (RC)} + \frac{q}{RC} e^{t / (RC)} &= \epsilon e^{t / (RC)} \\
-    \odv{}{t} \ab[q e^{t / (RC)}]                       &= \epsilon e^{t / (RC)} \\
-    q e^{t / (RC)}                                      &= \int_{0}^{t} \epsilon e^{t' / (RC)} \odif{t'} \\
-    q e^{t / (RC)}                                      &= RC \ab[\epsilon e^{t' / (RC)}]_{0}^{t} \\
-    q e^{t / (RC)}                                      &= RC \epsilon \ab[e^{t / (RC)} - 1] \\
-    q e^{t / (RC)}                                      &= \frac{q}{RC} \epsilon \ab[e^{t / (RC)} - 1] \\
+    \epsilon - \odv{Q}{t} R - \frac{Q}{C}               &= 0 \\
+    \odv{Q}{t} R + \frac{Q}{C}                          &= \epsilon \\
+    \odv{Q}{t} + \frac{Q}{RC}                           &= \epsilon \\
+    \odv{Q}{t} e^{t / (RC)} + \frac{Q}{RC} e^{t / (RC)} &= \epsilon e^{t / (RC)} \\
+    \odv{}{t} \ab[Q e^{t / (RC)}]                       &= \epsilon e^{t / (RC)} \\
+    Q e^{t / (RC)}                                      &= \int_{0}^{t} \epsilon e^{t' / (RC)} \odif{t'} \\
+    Q e^{t / (RC)}                                      &= RC \ab[\epsilon e^{t' / (RC)}]_{0}^{t} \\
+    Q e^{t / (RC)}                                      &= RC \epsilon \ab[e^{t / (RC)} - 1] \\
+    Q e^{t / (RC)}                                      &= \frac{RC}{Q} \epsilon \ab[e^{t / (RC)} - 1] \\
   \end{aligned}
 \end{equation}
