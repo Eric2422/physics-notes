@@ -95,7 +95,7 @@ Ohm's law~[\pgRef{eq:ohm-law}], and \pgRef{eq:capacitance-def} we know
 \begin{equation}
   \epsilon - IR - \frac{q}{C} = 0.
 \end{equation}
-From \pgRef{eq:current-charge}, we get
+From \pgRef{eq:current-charge}, the equation for the charge is
 \begin{equation}
   \begin{aligned}
     \epsilon - \odv{q}{t} R - \frac{q}{C}               &= 0 \\
@@ -103,14 +103,9 @@ From \pgRef{eq:current-charge}, we get
     \odv{q}{t} + \frac{q}{RC}                           &= \epsilon \\
     \odv{q}{t} e^{t / (RC)} + \frac{q}{RC} e^{t / (RC)} &= \epsilon e^{t / (RC)} \\
     \odv{}{t} \ab[q e^{t / (RC)}]                       &= \epsilon e^{t / (RC)} \\
-    q e^{t / (RC)}                                      &= \int \epsilon e^{t / (RC)} \odif{t}
-  \end{aligned}
-\end{equation}
-Awkwardly, we need an integration constant but \(C\) is already taken.
-Let us use \(C_\mathrm{i}\) instead, giving us
-\begin{equation}
-  \begin{aligned}
-    q e^{t / (RC)} &= \epsilon RC e^{t / (RC)} + C_\mathrm{i} \\
-    q              &= \epsilon RC + C_\mathrm{i} e^{-t / (RC)} \\
+    q e^{t / (RC)}                                      &= \int_{0}^{t} \epsilon e^{t' / (RC)} \odif{t'} \\
+    q e^{t / (RC)}                                      &= RC \ab[\epsilon e^{t' / (RC)}]_{0}^{t} \\
+    q e^{t / (RC)}                                      &= RC \epsilon \ab[e^{t / (RC)} - 1] \\
+    q e^{t / (RC)}                                      &= \frac{q}{RC} \epsilon \ab[e^{t / (RC)} - 1] \\
   \end{aligned}
 \end{equation}
