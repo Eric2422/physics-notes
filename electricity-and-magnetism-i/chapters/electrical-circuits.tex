@@ -22,7 +22,7 @@ this is called "\textbf{conventional current}".
 
 Electric currents occur in response to a voltage,
 and the voltage that drives a circuit is the \textbf{electromotive
-force} (\textbf{emf}, symbol:~\(\epsilon\)).
+force} (\textbf{emf}, symbol:~\(\mathcal{E}\)).
 Despite its name, the electromotive force is not a force.
 
 The relation between the voltage~\(V\) and current~\(I\) is given by
@@ -84,28 +84,39 @@ current or voltage.
 \section{RC Circuits}
 
 \textbf{RC circuits} are composed of a resistor and capacitor
-hooked up to a voltage source.
-They charge and and discharge gradually.
-Practically, any time you charge or discharge a capacitor,
-it is going to take time since wires have an inherent resistance.
-(You could try superconductors, but I doubt you have access to them.)
+connected in series.
+If we connect the RC circuit to a voltage source, it will charge.
+If we disconnect, it will discharge.
 
+Assume we have an RC circuit connected to a voltage source~\(\mathcal{E}\).
 From Kirchoff's loop rule~[\pgRef{eq:kirchoffs-loop-rule}],
-Ohm's law~[\pgRef{eq:ohm-law}], and \pgRef{eq:capacitance-def} we know
+Ohm's law~[\pgRef{eq:ohm-law}], and \pgRef{eq:capacitance-def},
+the equation for the voltage is
 \begin{equation}
-  \epsilon - IR - \frac{Q}{C} = 0.
+  \mathcal{E} - IR - \frac{Q}{C} = 0.
 \end{equation}
-From \pgRef{eq:current-charge}, the equation for the charge is
+From \pgRef{eq:current-charge}, we can rewrite this in terms of charge,
+so the charge as a function of time is
 \begin{equation}
   \begin{aligned}
-    \epsilon - \odv{Q}{t} R - \frac{Q}{C}               &= 0 \\
-    \odv{Q}{t} R + \frac{Q}{C}                          &= \epsilon \\
-    \odv{Q}{t} + \frac{Q}{RC}                           &= \epsilon \\
-    \odv{Q}{t} e^{t / (RC)} + \frac{Q}{RC} e^{t / (RC)} &= \epsilon e^{t / (RC)} \\
-    \odv{}{t} \ab[Q e^{t / (RC)}]                       &= \epsilon e^{t / (RC)} \\
-    Q e^{t / (RC)}                                      &= \int_{0}^{t} \epsilon e^{t' / (RC)} \odif{t'} \\
-    Q e^{t / (RC)}                                      &= RC \ab[\epsilon e^{t' / (RC)}]_{0}^{t} \\
-    Q e^{t / (RC)}                                      &= RC \epsilon \ab[e^{t / (RC)} - 1] \\
-    Q e^{t / (RC)}                                      &= \frac{RC}{Q} \epsilon \ab[e^{t / (RC)} - 1] \\
+    \mathcal{E} - \odv{Q}{t} R - \frac{Q}{C}            &= 0 \\
+    \mathcal{E}                                         &= \odv{Q}{t} R + \frac{Q}{C} \\
+    \odv{Q}{t} R + \frac{Q}{C}                          &= \mathcal{E} \\
+    \odv{Q}{t} + \frac{Q}{RC}                           &= \frac{\mathcal{E}}{R} \\
+    \odv{Q}{t} e^{t / (RC)} + \frac{Q}{RC} e^{t / (RC)} &= \frac{\mathcal{E}}{R} e^{t / (RC)} \\
+    \odv{}{t} \ab[Q e^{t / (RC)}]                       &= \frac{\mathcal{E}}{R} e^{t / (RC)} \\
+    Q e^{t / (RC)}                                      &= \frac{\mathcal{E}}{R} \int_{0}^{t} e^{t' / (RC)} \odif{t'} \\
+    Q e^{t / (RC)}                                      &= \frac{\mathcal{E}}{R^2 C} \ab[e^{t' / (RC)}]_{0}^{t} \\
+    Q e^{t / (RC)}                                      &= \frac{\mathcal{E}}{R^2 C} \ab[e^{t / (RC)} - 1] \\
+    Q                                                   &= \frac{\mathcal{E}}{R^2 C} \ab[e^{t / (RC)} - 1] e^{-t / (RC)} \\
+    Q                                                   &= \frac{\mathcal{E}}{R^2 C} \ab[1 - e^{-t / (RC)}].
   \end{aligned}
+\end{equation}
+Frequently, we define the time constant~\(\tau\) as
+\begin{equation}
+  \tau \coloneq RC,
+\end{equation}
+so our equation becomes
+\begin{equation}
+  Q = \frac{\mathcal{E}}{\tau} \ab[1 - e^{-t / \tau}].
 \end{equation}
