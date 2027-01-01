@@ -106,10 +106,10 @@ so the charge as a function of time is
     \odv{Q}{t} e^{t / (RC)} + \frac{Q}{RC} e^{t / (RC)} &= \frac{\mathcal{E}}{R} e^{t / (RC)} \\
     \odv{}{t} \ab[Q e^{t / (RC)}]                       &= \frac{\mathcal{E}}{R} e^{t / (RC)} \\
     Q e^{t / (RC)}                                      &= \frac{\mathcal{E}}{R} \int_{0}^{t} e^{t' / (RC)} \odif{t'} \\
-    Q e^{t / (RC)}                                      &= \frac{\mathcal{E}}{R^2 C} \ab[e^{t' / (RC)}]_{0}^{t} \\
-    Q e^{t / (RC)}                                      &= \frac{\mathcal{E}}{R^2 C} \ab[e^{t / (RC)} - 1] \\
-    Q                                                   &= \frac{\mathcal{E}}{R^2 C} \ab[e^{t / (RC)} - 1] e^{-t / (RC)} \\
-    Q                                                   &= \frac{\mathcal{E}}{R^2 C} \ab[1 - e^{-t / (RC)}].
+    Q e^{t / (RC)}                                      &= \mathcal{E} C \ab[e^{t' / (RC)}]_{0}^{t} \\
+    Q e^{t / (RC)}                                      &= \mathcal{E} C \ab[e^{t / (RC)} - 1] \\
+    Q                                                   &= \mathcal{E} C \ab[e^{t / (RC)} - 1] e^{-t / (RC)} \\
+    Q                                                   &= \mathcal{E} C \ab[1 - e^{-t / (RC)}].
   \end{aligned}
 \end{equation}
 Frequently, we define the time constant~\(\tau\) as
@@ -118,5 +118,5 @@ Frequently, we define the time constant~\(\tau\) as
 \end{equation}
 so our equation becomes
 \begin{equation}
-  Q = \frac{\mathcal{E}}{\tau} \ab[1 - e^{-t / \tau}].
+  Q = \frac{\mathcal{E} \tau}{R} \ab[1 - e^{-t / \tau}].
 \end{equation}
