@@ -54,7 +54,7 @@ def position(
 ) -> npt.NDArray:
     """Return the position of a falling object at the given times.
 
-    Parametres
+    Parameters
     ----------
     time : `npt.NDArray[np.float64]`
         The times to calculate the velocities at in seconds (s).
