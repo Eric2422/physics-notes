@@ -42,7 +42,7 @@ which has SI units of henries (\unit{\H}) and is defined as
   L \coloneq \frac{V}{\odv{I}{t}}.
 \end{equation}
 
-\section{LC Circuits}
+\subsection{LC Circuits}
 
 \textbf{LC circuits}, as the name suggests,
 are composed of an inductor and a capacitor.
@@ -51,7 +51,7 @@ it forms an oscillation between storing energy in electric and magnetic fields.
 
 The angular frequency~\(\omega\) of the LC circuit is given by
 \begin{equation}
-  \omega = \frac{1}{\sqrt{L C}}.
+  \omega = \frac{1}{\sqrt{LC}}.
 \end{equation}
 
 \section{Maxwell's Equations}
@@ -72,11 +72,12 @@ The equations are
     \oiint_S \vec{B} \cdot \odif{\vec{A}} = 0,
   \end{equation}
   \begin{equation}
-    \oint_C \vec{E} \cdot \odif{\vec{\ell}} = - \odv{\Phi_B}{t},
+    \oint_C \vec{E} \cdot \odif{\vec{\ell}} = -\odv{\Phi_B}{t},
   \end{equation}
   \begin{equation}
     \oint_C \vec{B} \cdot \odif{\vec{\ell}}
-    = \mu_0 I + \mu_0 \epsilon \odv{\Phi_E}{t}.
+    =
+    \mu_0 I + \mu_0 \epsilon \odv{\Phi_E}{t}.
   \end{equation}
 \end{subequations}
 Indeed, these are Gauss's law for electricity~[\pgRef{eq:gauss-law}],
@@ -84,11 +85,8 @@ Gauss' law for magnetism~[\pgRef{eq:gauss-law-magnetism}],
 the Faraday-Lenz law~[\pgRef{eq:faraday-lenz-law}],
 and Ampère's law~[\pgRef{eq:amperes-law}] (sort of).
 It turns out that Ampère's law was incomplete,
-and Maxwell added the
-\begin{equation*}
-  \mu_0 \epsilon \odv{\Phi_E}{t}
-\end{equation*}
-term, which is often uncreatively called "Maxwell's addition to Ampère's law".
+and Maxwell added the \(\mu_0 \epsilon \odv{\Phi_E}/{t}\) term,
+which is often uncreatively called "Maxwell's addition to Ampère's law".
 The new combined equation is known as the \textbf{Ampère-Maxwell law}.
 
 The Faraday-Lenz law suggests that changing magnetic fields
